@@ -1,0 +1,20 @@
+{
+  "name": "prepdy-hk-company-secretary",
+  "version": "1.0.0",
+  "description": "Hong Kong company secretary guide by Prepdy Limited: bilingual (English and Traditional Chinese) guides, forms, fees, deadlines and the Companies Ordinance.",
+  "author": {
+    "name": "Prepdy Limited",
+    "email": "info@prepdy.com",
+    "url": "https://www.prepdy.com"
+  },
+  "homepage": "https://www.prepdy.com",
+  "license": "Proprietary",
+  "keywords": [
+    "hong-kong",
+    "company-secretary",
+    "companies-registry",
+    "cap-622",
+    "compliance",
+    "公司秘書"
+  ]
+}
