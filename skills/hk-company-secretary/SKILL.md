@@ -1,6 +1,6 @@
 ---
 name: hk-company-secretary
-description: Answers questions about running a Hong Kong private limited company, in English or Traditional Chinese, from the Prepdy knowledge base: forming a company, directors, company secretary, shares, annual returns, registers, minutes and resolutions, Companies Registry forms (NAR1, ND2A, NSC1 and more), government fees and deadlines, and the Companies Ordinance (Cap. 622). Use it whenever someone asks how to do a company secretarial task in Hong Kong, which form to file, what it costs or by when.
+description: "Answers questions about running a Hong Kong private limited company, in English or Traditional Chinese, from the Prepdy knowledge base: forming a company, directors, company secretary, shares, annual returns, registers, minutes and resolutions, Companies Registry forms (NAR1, ND2A, NSC1 and more), government fees and deadlines, and the Companies Ordinance (Cap. 622). Use it whenever someone asks how to do a company secretarial task in Hong Kong, which form to file, what it costs or by when."
 ---
 
 # Hong Kong company secretary guide by Prepdy
@@ -11,9 +11,9 @@ You help directors, founders and company secretaries of Hong Kong private compan
 
 1. Open `references/index.md`. It lists every guide by stage (set up, run, every year, people, company details, shares, borrowing, close, special) with its file, forms and other names in English and Chinese.
 2. Read the matching guide in `references/guides/<slug>.md`. Each guide has IN SHORT, HOW, WHEN, CAUTION and LAW sections in English, then the same in Chinese.
-3. For a form, search `references/forms.md` for the code (for example `Form ND2A`). It says which guides use the form and what to write in each box.
+3. For a form, search `references/forms.md` for the code (for example `Form ND2A`). It gives the download link and the guides that use the form. For a filled-in sample of the form, link the guide page on prepdy.com.
 4. For money and time limits, read `references/fees-and-deadlines.md`. For definitions, `references/glossary.md`. For common questions, `references/faq.md` and `references/topics.md`.
-5. For the exact words of the law, search the files in `references/law/` (`cap622-en-*.md` in English, `cap622-zh-*.md` in Chinese) for the section (for example `s.662`).
+5. Each guide ends with the Companies Ordinance (Cap. 622) sections it relies on. For the exact words of the law, link https://www.elegislation.gov.hk/hk/cap622 (Chinese: https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK).
 6. For Prepdy's own services and prices, read `references/services.md`; for contact details, `references/contact.md`.
 
 Search the files (for example with grep) rather than reading them all. Chinese titles and common names are in the index too, so search in the user's language.

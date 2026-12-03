@@ -53,28 +53,7 @@ Example: if the company gets a general notice on 1 June, send a copy to each oth
 
 #### LAW
 
-Companies Ordinance (Cap. 622):
-
-| Section | What it says |
-| --- | --- |
-| [s.465(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A director must use reasonable care, skill and diligence |
-| [s.465(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The level is that of a reasonably careful person with the knowledge of that director and of a person in that job |
-| [s.536(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A director with a material interest in a significant transaction with the company must declare it to the other directors |
-| [s.536(3)](https://www.elegislation.gov.hk/hk/cap622!en) | A director must make a new declaration if the first one is incorrect or incomplete |
-| [s.537(1)](https://www.elegislation.gov.hk/hk/cap622!en) | For a transaction already entered, the director must declare as soon as possible |
-| [s.537(2)](https://www.elegislation.gov.hk/hk/cap622!en) | For a proposed transaction, the director must declare before the company enters it |
-| [s.538(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The three methods: at a directors' meeting, by a notice in writing, or by a general notice |
-| [s.538(3)](https://www.elegislation.gov.hk/hk/cap622!en) | A declaration by a notice in writing is part of the next directors' meeting |
-| [s.541(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must send a copy of a general notice to the other directors not later than 15 days after it gets the notice |
-| [s.542(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The fine for a director who does not declare |
-| [s.481(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must record the minutes of directors' meetings and the directors' resolutions without a meeting |
-
-Model Articles for Private Companies Limited by Shares (Cap. 622H, Schedule 2). These rules apply if the articles of the company use the model articles:
-
-| Model article | What it says |
-| --- | --- |
-| [model article 16(2)](https://www.elegislation.gov.hk/hk/cap622H!en) | A director with a material interest must declare it to the other directors |
-| [model article 16(3)](https://www.elegislation.gov.hk/hk/cap622H!en) | That director must not vote on the matter and does not count in the quorum |
+Cap. 622: s.465(1), s.465(2), s.536(1), s.536(3), s.537(1), s.537(2), s.538(1), s.538(3), s.541(1), s.542(1), s.481(1), Model article, model article 16(2), model article 16(3)
 
 ### 中文（繁體）
 
@@ -123,25 +102,4 @@ Model Articles for Private Companies Limited by Shares (Cap. 622H, Schedule 2). 
 
 #### 法例
 
-《公司條例》(第622章)：
-
-| 條文 | 內容 |
-| --- | --- |
-| [第465(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 董事必須以合理水平的謹慎、技巧及努力行事 |
-| [第465(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 水平是指一名合理努力的人，具備該董事本身及擔任該職位的人應有的知識時，會達到的水平 |
-| [第536(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 董事如在與公司訂立的重大交易中有具相當分量的利害關係，必須向其他董事申報 |
-| [第536(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 如首次申報不準確或不完整，董事必須再作申報 |
-| [第537(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 就已訂立的交易，董事必須盡快申報 |
-| [第537(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 就擬進行的交易，董事必須在公司訂立交易前申報 |
-| [第538(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 三種方法：在董事會議上、藉書面通知，或藉一般通知 |
-| [第538(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 藉書面通知作出的申報，視為下一次董事會議的議事程序的一部分 |
-| [第541(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須在收到一般通知後的15日內，把文本送交其他董事 |
-| [第542(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 董事不申報的罰款 |
-| [第481(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須記錄董事會議的會議紀錄及不經會議通過的董事決議 |
-
-《私人股份有限公司的章程細則範本》(第622H章附表2)。如公司的章程細則採用章程細則範本，以下規則適用：
-
-| 章程細則範本 | 內容 |
-| --- | --- |
-| [章程細則範本第16(2)條](https://www.elegislation.gov.hk/hk/cap622H!zh-Hant-HK) | 有具相當分量的利害關係的董事，必須向其他董事申報 |
-| [章程細則範本第16(3)條](https://www.elegislation.gov.hk/hk/cap622H!zh-Hant-HK) | 該董事不得就該事項表決，亦不計入法定人數 |
+Cap. 622: 第465(1)條, 第465(2)條, 第536(1)條, 第536(3)條, 第537(1)條, 第537(2)條, 第538(1)條, 第538(3)條, 第541(1)條, 第542(1)條, 第481(1)條, 章程細則範本, 章程細則範本第16(2)條, 章程細則範本第16(3)條

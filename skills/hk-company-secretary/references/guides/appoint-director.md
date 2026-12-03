@@ -41,42 +41,7 @@ Example: if the appointment is on 1 June, send Form ND2A on or before 16 June.
 
 #### LAW
 
-Companies Ordinance (Cap. 622):
-
-| Section | What it says |
-| --- | --- |
-| [s.454(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A private company must have at least one director |
-| [s.457(2)](https://www.elegislation.gov.hk/hk/cap622!en) | A private company must have at least one director who is a natural person |
-| [s.459(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A person must be 18 years old or more to be a director |
-| [s.459(2)](https://www.elegislation.gov.hk/hk/cap622!en) | An appointment of a person who is less than 18 years old is void |
-| [s.641(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A company must keep a register of its directors |
-| [s.645(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must send a notice of the appointment not later than 15 days after the appointment, and the notice must say that the person accepts the appointment |
-| [s.645(6)](https://www.elegislation.gov.hk/hk/cap622!en) | The fine for the company and for each responsible person |
-
-Model Articles for Private Companies Limited by Shares (Cap. 622H, Schedule 2). These rules apply if the articles of the company use the model articles:
-
-| Model article | What it says |
-| --- | --- |
-| [model article 22(1)](https://www.elegislation.gov.hk/hk/cap622H!en) | The members can appoint a director by an ordinary resolution, and the directors can appoint a director by a decision |
-| [model article 22(3)](https://www.elegislation.gov.hk/hk/cap622H!en) | The directors can appoint a director only to fill a casual vacancy or to add a director |
-
-#### FORM SAMPLE: Form ND2A
-
-Sample: ND2A_Specimen-e.pdf
-
-| Box on Form ND2A | What to write |
-| --- | --- |
-| Business Registration Number | The first 8 digits of the business registration number |
-| 1 Company Name | The name exactly as on the Certificate of Incorporation or the Certificate of Change of Name |
-| 2 Cessation | Leave this section empty when the form is only for an appointment |
-| 3 Capacity | Put a tick in the box "Director" |
-| 3 Name in Chinese, Name in English | The name exactly as on the identity card or the passport (write the surname and the other names in their own boxes) |
-| 3 Correspondence Address | An address where the director can get letters (the public can see this address) |
-| 3 Identification | The first part of the Hong Kong identity card number, or the passport details |
-| 3 Date of Appointment | The date of the appointment (day, month, year) |
-| 3 Consent to Act as Director | The new director signs here |
-| Signed, Name, Date | The signature and name of a director or the company secretary, with the title that does not apply deleted |
-| PI-ND2A sheet | The full identity card number and the usual residential address of the new director |
+Cap. 622: s.454(1), s.457(2), s.459(1), s.459(2), s.641(1), s.645(1), s.645(6), Model article, model article 22(1), model article 22(3)
 
 ### 中文（繁體）
 
@@ -112,39 +77,4 @@ Sample: ND2A_Specimen-e.pdf
 
 #### 法例
 
-《公司條例》(第622章)：
-
-| 條文 | 內容 |
-| --- | --- |
-| [第454(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 私人公司必須最少有一名董事 |
-| [第457(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 私人公司必須最少有一名董事是自然人 |
-| [第459(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 擔任董事的人必須已年滿18歲 |
-| [第459(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 委任未滿18歲的人屬無效 |
-| [第641(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須備存董事登記冊 |
-| [第645(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須在委任後的15日內送交委任通知，通知必須述明該人接受委任 |
-| [第645(6)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司及每名責任人的罰款 |
-
-《私人股份有限公司的章程細則範本》(第622H章附表2)。如公司的章程細則採用章程細則範本，以下規則適用：
-
-| 章程細則範本 | 內容 |
-| --- | --- |
-| [章程細則範本第22(1)條](https://www.elegislation.gov.hk/hk/cap622H!zh-Hant-HK) | 股東可藉普通決議委任董事，董事可藉決定委任董事 |
-| [章程細則範本第22(3)條](https://www.elegislation.gov.hk/hk/cap622H!zh-Hant-HK) | 董事只可為填補期中空缺或增加董事而委任董事 |
-
-#### 表格樣本：表格ND2A
-
-Sample: ND2A_Specimen-c.pdf
-
-| 表格ND2A的欄目 | 填寫內容 |
-| --- | --- |
-| 商業登記號碼 Business Registration Number | 商業登記號碼的首8位數字 |
-| 1 公司名稱 Company Name | 與公司註冊證明書或公司更改名稱證明書上的名稱完全相同 |
-| 2 停任 Cessation | 如表格只用於委任，此部分留空 |
-| 3 身分 Capacity | 在「董事」方格加上剔號 |
-| 3 中文姓名、英文姓名 Name in Chinese, Name in English | 與身分證或護照上的姓名完全相同（姓氏及名字分別填在各自的方格） |
-| 3 通訊地址 Correspondence Address | 董事可以收信的地址（公眾可以查閱此地址） |
-| 3 身分識別 Identification | 香港身分證號碼的首部分，或護照資料 |
-| 3 委任日期 Date of Appointment | 委任的日期（日、月、年） |
-| 3 出任董事職位同意書 Consent to Act as Director | 新董事在此簽署 |
-| 簽署、姓名、日期 Signed, Name, Date | 一名董事或公司秘書的簽署及姓名，並刪去不適用的職銜 |
-| PI-ND2A頁 | 新董事的完整身分證號碼及通常住址 |
+Cap. 622: 第454(1)條, 第457(2)條, 第459(1)條, 第459(2)條, 第641(1)條, 第645(1)條, 第645(6)條, 章程細則範本, 章程細則範本第22(1)條, 章程細則範本第22(3)條

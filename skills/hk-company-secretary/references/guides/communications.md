@@ -44,18 +44,7 @@ Example: if a member gets the financial statements by email on 1 June and asks f
 
 #### LAW
 
-Companies Ordinance (Cap. 622):
-
-| Section | What it says |
-| --- | --- |
-| [s.828(2)](https://www.elegislation.gov.hk/hk/cap622!en) | A person can send a document to a company in electronic form if the company agreed |
-| [s.831(3)](https://www.elegislation.gov.hk/hk/cap622!en) | A company can send a document in electronic form to a person who agreed and gave an address |
-| [s.832](https://www.elegislation.gov.hk/hk/cap622!en) | How a company sends a document on paper |
-| [s.833(3)](https://www.elegislation.gov.hk/hk/cap622!en) | A company can send a document by a website to a person who agreed, with a notification, and with the document kept on the website for 28 days if no other time is set |
-| [s.833(4)](https://www.elegislation.gov.hk/hk/cap622!en) | A member who does not answer the request of the company is taken to agree to the website |
-| [s.835](https://www.elegislation.gov.hk/hk/cap622!en) | Documents for joint holders of shares or debentures |
-| [s.837(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A member can ask for a paper copy not later than 28 days after the member gets the document in another form |
-| [s.837(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must send the paper copy without a fee not later than 21 days after the request |
+Cap. 622: s.828(2), s.831(3), s.832, s.833(3), s.833(4), s.835, s.837(1), s.837(2)
 
 ### 中文（繁體）
 
@@ -95,15 +84,4 @@ Companies Ordinance (Cap. 622):
 
 #### 法例
 
-《公司條例》(第622章)：
-
-| 條文 | 內容 |
-| --- | --- |
-| [第828(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 如公司同意，任何人可以電子形式向公司送交文件 |
-| [第831(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司可以電子形式向已同意並已提供地址的人送交文件 |
-| [第832條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司如何以紙本形式送交文件 |
-| [第833(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司可藉網站向已同意的人送交文件，但須發出通知，而如沒有定明其他期間，文件須在網站上保留28日 |
-| [第833(4)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 沒有回覆公司要求的股東視為同意使用網站 |
-| [第835條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 給股份或債權證聯名持有人的文件 |
-| [第837(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 股東可在以其他形式收到文件後的28日內要求紙本文本 |
-| [第837(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須在收到要求後的21日內免費送交紙本文本 |
+Cap. 622: 第828(2)條, 第831(3)條, 第832條, 第833(3)條, 第833(4)條, 第835條, 第837(1)條, 第837(2)條

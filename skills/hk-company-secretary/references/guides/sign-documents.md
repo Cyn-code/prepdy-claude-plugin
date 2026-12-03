@@ -43,26 +43,7 @@ Example: if the company signs a lease on 1 June, the directors' resolution that 
 
 #### LAW
 
-Companies Ordinance (Cap. 622):
-
-| Section | What it says |
-| --- | --- |
-| [s.121(3)](https://www.elegislation.gov.hk/hk/cap622!en) | A person who acts with the authority of the company can sign a written contract for the company |
-| [s.124(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A company can have a common seal |
-| [s.124(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The common seal must be a metal seal with the company name on it |
-| [s.124(3)](https://www.elegislation.gov.hk/hk/cap622!en) | The fine for the company and for each responsible person |
-| [s.127(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A company can execute a document with its common seal |
-| [s.127(3)](https://www.elegislation.gov.hk/hk/cap622!en) | A company can execute a document without a seal: the sole director signs, or 2 directors, or one director and the company secretary |
-| [s.127(5)](https://www.elegislation.gov.hk/hk/cap622!en) | A document signed in this way, which says that the company executes it, is the same as a document with the seal |
-| [s.128(1)](https://www.elegislation.gov.hk/hk/cap622!en) | How a company executes a deed |
-| [s.129(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A company can give a power of attorney by a deed |
-
-Model Articles for Private Companies Limited by Shares (Cap. 622H, Schedule 2). These rules apply if the articles of the company use the model articles:
-
-| Model article | What it says |
-| --- | --- |
-| [model article 81(1)](https://www.elegislation.gov.hk/hk/cap622H!en) | A common seal can be used only with the authority of the directors |
-| [model article 81(4)](https://www.elegislation.gov.hk/hk/cap622H!en) | Who must sign a document next to the common seal |
+Cap. 622: s.121(3), s.124(1), s.124(2), s.124(3), s.127(1), s.127(3), s.127(5), s.128(1), s.129(1), Model article, model article 81(1), model article 81(4)
 
 ### 中文（繁體）
 
@@ -101,23 +82,4 @@ Model Articles for Private Companies Limited by Shares (Cap. 622H, Schedule 2). 
 
 #### 法例
 
-《公司條例》(第622章)：
-
-| 條文 | 內容 |
-| --- | --- |
-| [第121(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 獲公司授權行事的人，可代公司簽署書面合約 |
-| [第124(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司可備有法團印章 |
-| [第124(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 法團印章必須是刻有公司名稱的金屬印章 |
-| [第124(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司及每名責任人的罰款 |
-| [第127(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司可藉蓋上法團印章簽立文件 |
-| [第127(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司可不蓋印章而簽立文件：由唯一董事簽署，或由2名董事簽署，或由一名董事及公司秘書簽署 |
-| [第127(5)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 以此方式簽署並述明由公司簽立的文件，具有猶如已蓋上印章的效力 |
-| [第128(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司簽立契據的方法 |
-| [第129(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司可藉契據給予授權書 |
-
-《私人股份有限公司的章程細則範本》(第622H章附表2)。如公司的章程細則採用章程細則範本，以下規則適用：
-
-| 章程細則範本 | 內容 |
-| --- | --- |
-| [章程細則範本第81(1)條](https://www.elegislation.gov.hk/hk/cap622H!zh-Hant-HK) | 法團印章只可在董事授權下使用 |
-| [章程細則範本第81(4)條](https://www.elegislation.gov.hk/hk/cap622H!zh-Hant-HK) | 誰須在蓋有法團印章的文件上簽署 |
+Cap. 622: 第121(3)條, 第124(1)條, 第124(2)條, 第124(3)條, 第127(1)條, 第127(3)條, 第127(5)條, 第128(1)條, 第129(1)條, 章程細則範本, 章程細則範本第81(1)條, 章程細則範本第81(4)條

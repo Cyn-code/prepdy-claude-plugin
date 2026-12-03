@@ -46,31 +46,7 @@ Example: if the sole director makes a decision on 1 June without a written resol
 
 #### LAW
 
-Companies Ordinance (Cap. 622):
-
-| Section | What it says |
-| --- | --- |
-| [s.481(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must record the minutes of directors' meetings and the directors' resolutions without a meeting |
-| [s.481(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must keep these records for at least 10 years |
-| [s.481(3)](https://www.elegislation.gov.hk/hk/cap622!en) | The fine for the company and for each responsible person |
-| [s.482(1)](https://www.elegislation.gov.hk/hk/cap622!en) | Minutes signed by the chairperson are evidence of the meeting |
-| [s.483(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A sole director of a private company must give a written record of a decision not later than 7 days after the decision, unless it is a written resolution |
-| [s.483(6)](https://www.elegislation.gov.hk/hk/cap622!en) | The fine for the sole director |
-| [s.483(8)](https://www.elegislation.gov.hk/hk/cap622!en) | The decision stays valid when the record is missing |
-
-Model Articles for Private Companies Limited by Shares (Cap. 622H, Schedule 2). These rules apply if the articles of the company use the model articles:
-
-| Model article | What it says |
-| --- | --- |
-| [model article 7(1)](https://www.elegislation.gov.hk/hk/cap622H!en) | The directors decide by a majority at a meeting, or by a unanimous decision |
-| [model article 7(2)](https://www.elegislation.gov.hk/hk/cap622H!en) | This rule does not apply to a company with only one director |
-| [model article 8(2)](https://www.elegislation.gov.hk/hk/cap622H!en) | A unanimous decision can be a resolution in writing that each eligible director signs |
-| [model article 9(1)](https://www.elegislation.gov.hk/hk/cap622H!en) | A director can call a directors' meeting, or tell the company secretary to call it |
-| [model article 9(2)](https://www.elegislation.gov.hk/hk/cap622H!en) | The notice gives the date, the time and the place |
-| [model article 11(2)](https://www.elegislation.gov.hk/hk/cap622H!en) | The quorum is 2, unless the directors set a different number |
-| [model article 14(1)](https://www.elegislation.gov.hk/hk/cap622H!en) | The chairperson has a casting vote when the votes are equal |
-| [model article 19](https://www.elegislation.gov.hk/hk/cap622H!en) | The company must keep a written record of each decision for at least 10 years |
-| [model article 20(2)](https://www.elegislation.gov.hk/hk/cap622H!en) | A sole director must give a written record of a decision not later than 7 days after the decision |
+Cap. 622: s.481(1), s.481(2), s.481(3), s.482(1), s.483(1), s.483(6), s.483(8), Model article, model article 7(1), model article 7(2), model article 8(2), model article 9(1), model article 9(2), model article 11(2), model article 14(1), model article 19, model article 20(2)
 
 ### 中文（繁體）
 
@@ -112,28 +88,4 @@ Model Articles for Private Companies Limited by Shares (Cap. 622H, Schedule 2). 
 
 #### 法例
 
-《公司條例》(第622章)：
-
-| 條文 | 內容 |
-| --- | --- |
-| [第481(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須記錄董事會議的會議紀錄及不經會議通過的董事決議 |
-| [第481(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須保存該等紀錄最少10年 |
-| [第481(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司及每名責任人的罰款 |
-| [第482(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 經主席簽署的會議紀錄，是會議的證據 |
-| [第483(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 私人公司的唯一董事必須在決定後的7日內提供書面紀錄，但以書面決議作出的決定除外 |
-| [第483(6)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 唯一董事的罰款 |
-| [第483(8)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 即使沒有紀錄，有關決定仍然有效 |
-
-《私人股份有限公司的章程細則範本》(第622H章附表2)。如公司的章程細則採用章程細則範本，以下規則適用：
-
-| 章程細則範本 | 內容 |
-| --- | --- |
-| [章程細則範本第7(1)條](https://www.elegislation.gov.hk/hk/cap622H!zh-Hant-HK) | 董事在會議上以過半數票作出決定，或作出一致決定 |
-| [章程細則範本第7(2)條](https://www.elegislation.gov.hk/hk/cap622H!zh-Hant-HK) | 此規則不適用於只有一名董事的公司 |
-| [章程細則範本第8(2)條](https://www.elegislation.gov.hk/hk/cap622H!zh-Hant-HK) | 一致決定可採用由每名合資格董事簽署的書面決議 |
-| [章程細則範本第9(1)條](https://www.elegislation.gov.hk/hk/cap622H!zh-Hant-HK) | 任何董事可召開董事會議，或授權公司秘書召開 |
-| [章程細則範本第9(2)條](https://www.elegislation.gov.hk/hk/cap622H!zh-Hant-HK) | 通知須列明日期、時間及地點 |
-| [章程細則範本第11(2)條](https://www.elegislation.gov.hk/hk/cap622H!zh-Hant-HK) | 法定人數是2人，除非董事另行訂定 |
-| [章程細則範本第14(1)條](https://www.elegislation.gov.hk/hk/cap622H!zh-Hant-HK) | 贊成及反對票數相等時，主席有決定票 |
-| [章程細則範本第19條](https://www.elegislation.gov.hk/hk/cap622H!zh-Hant-HK) | 公司必須保存每項決定的書面紀錄最少10年 |
-| [章程細則範本第20(2)條](https://www.elegislation.gov.hk/hk/cap622H!zh-Hant-HK) | 唯一董事必須在決定後的7日內提供書面紀錄 |
+Cap. 622: 第481(1)條, 第481(2)條, 第481(3)條, 第482(1)條, 第483(1)條, 第483(6)條, 第483(8)條, 章程細則範本, 章程細則範本第7(1)條, 章程細則範本第7(2)條, 章程細則範本第8(2)條, 章程細則範本第9(1)條, 章程細則範本第9(2)條, 章程細則範本第11(2)條, 章程細則範本第14(1)條, 章程細則範本第19條, 章程細則範本第20(2)條

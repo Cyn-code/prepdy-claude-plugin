@@ -46,24 +46,7 @@ Example: if the company sends the resolution on 1 June and the last member signs
 
 #### LAW
 
-Companies Ordinance (Cap. 622):
-
-| Section | What it says |
-| --- | --- |
-| [s.548(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The members can do by a written resolution anything that they can do at a general meeting, and no notice is necessary |
-| [s.548(4)](https://www.elegislation.gov.hk/hk/cap622!en) | The date of a written resolution is the date when it is passed |
-| [s.548(6)](https://www.elegislation.gov.hk/hk/cap622!en) | A written resolution cannot remove a director or an auditor before the end of the term of office |
-| [s.549](https://www.elegislation.gov.hk/hk/cap622!en) | The directors or a member can propose a written resolution |
-| [s.552(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must send a resolution that members with enough votes ask for |
-| [s.552(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The necessary part of the votes is 5%, or a lower part in the articles |
-| [s.553(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must send a copy of the resolution to each member |
-| [s.555(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must send a copy to the auditor on or before the circulation date |
-| [s.556(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The resolution passes when all the eligible members agree |
-| [s.556(4)](https://www.elegislation.gov.hk/hk/cap622!en) | A member cannot cancel the agreement |
-| [s.558(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The resolution lapses if it does not pass in the time in the articles, or in 28 days from the circulation date |
-| [s.559(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must tell each member and the auditor not later than 15 days after the resolution passes |
-| [s.561(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The articles cannot stop a written resolution |
-| [s.618(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must keep the resolution for at least 10 years |
+Cap. 622: s.548(1), s.548(4), s.548(6), s.549, s.552(1), s.552(2), s.553(1), s.555(1), s.556(1), s.556(4), s.558(1), s.559(1), s.561(1), s.618(2)
 
 ### 中文（繁體）
 
@@ -105,21 +88,4 @@ Companies Ordinance (Cap. 622):
 
 #### 法例
 
-《公司條例》(第622章)：
-
-| 條文 | 內容 |
-| --- | --- |
-| [第548(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 股東可藉書面決議作出任何可在股東大會上作出的事情，無須通知期 |
-| [第548(4)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 書面決議的日期是它獲通過的日期 |
-| [第548(6)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 書面決議不能在任期屆滿前罷免董事或將核數師免任 |
-| [第549條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 董事或股東可提出書面決議 |
-| [第552(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 如持有足夠表決權的股東提出要求，公司必須送交該決議 |
-| [第552(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 所需的表決權比例是5%，或章程細則訂明的較低比例 |
-| [第553(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須把決議的文本送交每名股東 |
-| [第555(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須在傳閱日期當日或之前把文本送交核數師 |
-| [第556(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 全體合資格股東同意時，決議即獲通過 |
-| [第556(4)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 股東不能撤回同意 |
-| [第558(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 如決議沒有在章程細則訂明的期限內，或在傳閱日期起計的28日內通過，即告失效 |
-| [第559(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須在決議通過後的15日內通知每名股東及核數師 |
-| [第561(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 章程細則不能阻止書面決議 |
-| [第618(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須保存決議最少10年 |
+Cap. 622: 第548(1)條, 第548(4)條, 第548(6)條, 第549條, 第552(1)條, 第552(2)條, 第553(1)條, 第555(1)條, 第556(1)條, 第556(4)條, 第558(1)條, 第559(1)條, 第561(1)條, 第618(2)條

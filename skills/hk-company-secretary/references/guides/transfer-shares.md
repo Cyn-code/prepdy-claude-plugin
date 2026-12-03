@@ -44,28 +44,7 @@ Example: if the company gets the stamped instrument of transfer on 1 June, regis
 
 #### LAW
 
-Companies Ordinance (Cap. 622):
-
-| Section | What it says |
-| --- | --- |
-| [s.134(2)](https://www.elegislation.gov.hk/hk/cap622!en) | A share can be transferred as the articles of the company allow |
-| [s.150(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must not register a transfer unless it gets a proper instrument of transfer |
-| [s.151(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must register the transfer, or send a notice of refusal, not later than 2 months after it gets the instrument of transfer |
-| [s.151(4)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must give the reasons for a refusal, or register the transfer, not later than 28 days after a request |
-| [s.151(5)](https://www.elegislation.gov.hk/hk/cap622!en) | The fine for the company and for each responsible person |
-| [s.155(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must have the share certificate ready for a transfer |
-| [s.155(2)](https://www.elegislation.gov.hk/hk/cap622!en) | For a private company, the time is 2 months after the day when the company gets the transfer |
-| [s.627(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The register of members must show the date when a person becomes a member and the date when a person stops as a member |
-
-Stamp Duty Ordinance (Cap. 117): stamp duty is paid on the bought note, the sold note and the instrument of transfer.
-
-Model Articles for Private Companies Limited by Shares (Cap. 622H, Schedule 2). These rules apply if the articles of the company use the model articles:
-
-| Model article | What it says |
-| --- | --- |
-| [model article 63(1)](https://www.elegislation.gov.hk/hk/cap622H!en) | Shares are transferred by an instrument of transfer in a usual form, signed for the seller and for the buyer |
-| [model article 63(2)](https://www.elegislation.gov.hk/hk/cap622H!en) | The company cannot ask for a fee to register a transfer |
-| [model article 64(1)](https://www.elegislation.gov.hk/hk/cap622H!en) | When the directors can refuse to register a transfer |
+Cap. 622: s.134(2), s.150(1), s.151(2), s.151(4), s.151(5), s.155(1), s.155(2), s.627(2), Model article, model article 63(1), model article 63(2), model article 64(1)
 
 ### 中文（繁體）
 
@@ -105,25 +84,4 @@ Model Articles for Private Companies Limited by Shares (Cap. 622H, Schedule 2). 
 
 #### 法例
 
-《公司條例》(第622章)：
-
-| 條文 | 內容 |
-| --- | --- |
-| [第134(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 股份可按公司章程細則容許的方式轉讓 |
-| [第150(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 除非公司收到妥當的轉讓文書，否則不得登記轉讓 |
-| [第151(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須在收到轉讓文書後的2個月內登記轉讓，或送交拒絕登記通知 |
-| [第151(4)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須在收到要求後的28日內說明拒絕的理由，或登記轉讓 |
-| [第151(5)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司及每名責任人的罰款 |
-| [第155(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須為轉讓備妥股份證明書 |
-| [第155(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 就私人公司而言，時限是公司收到轉讓當日後的2個月 |
-| [第627(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 股東登記冊必須顯示某人成為股東的日期及停任股東的日期 |
-
-《印花稅條例》(第117章)：買入單據、賣出單據及轉讓文書須繳付印花稅。
-
-《私人股份有限公司的章程細則範本》(第622H章附表2)。如公司的章程細則採用章程細則範本，以下規則適用：
-
-| 章程細則範本 | 內容 |
-| --- | --- |
-| [章程細則範本第63(1)條](https://www.elegislation.gov.hk/hk/cap622H!zh-Hant-HK) | 股份藉常用格式的轉讓文書轉讓，由賣方及買方或其代表簽署 |
-| [章程細則範本第63(2)條](https://www.elegislation.gov.hk/hk/cap622H!zh-Hant-HK) | 公司不得就登記轉讓收取費用 |
-| [章程細則範本第64(1)條](https://www.elegislation.gov.hk/hk/cap622H!zh-Hant-HK) | 董事可拒絕登記轉讓的情況 |
+Cap. 622: 第134(2)條, 第150(1)條, 第151(2)條, 第151(4)條, 第151(5)條, 第155(1)條, 第155(2)條, 第627(2)條, 章程細則範本, 章程細則範本第63(1)條, 章程細則範本第63(2)條, 章程細則範本第64(1)條

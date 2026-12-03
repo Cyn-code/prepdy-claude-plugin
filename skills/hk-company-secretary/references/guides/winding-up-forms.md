@@ -52,28 +52,7 @@ Example: if the directors sign Form NW1 on 1 June, the members pass the special 
 
 #### LAW
 
-Companies (Winding Up and Miscellaneous Provisions) Ordinance (Cap. 32): the special resolution for a voluntary winding up, the certificate of solvency, the appointment and the duties of the liquidator, the notices in the Gazette, the final meeting and the dissolution.
-
-Companies Ordinance (Cap. 622):
-
-| Section | What it says |
-| --- | --- |
-| [s.622(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A resolution for a voluntary winding up is one of the resolutions that the company must send for registration |
-| [s.622(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The copy must be sent not later than 15 days after the resolution passes |
-| [s.564(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A special resolution passes by a majority of at least 75% |
-| [s.750(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The conditions for deregistration, which is the other way to close a company with no debts |
-
-#### FORM SAMPLE: Form NW1
-
-Sample: NW1_sample.pdf
-
-| Box on Form NW1 | What to write |
-| --- | --- |
-| Business Registration Number | The first 8 digits of the business registration number |
-| 1 Company Name | The name exactly as on the Certificate of Incorporation or the Certificate of Change of Name |
-| 2 Certificate | The opinion of the directors that the company can pay its debts in full in not more than 12 months from the start of the winding up |
-| Schedule 1 | The statement of the assets and the debts of the company at the latest date before the certificate |
-| Names, signatures and date | The name and the signature of each director who makes the certificate, and the date |
+Cap. 622: s.622(1), s.622(2), s.564(1), s.750(2)
 
 ### 中文（繁體）
 
@@ -120,25 +99,4 @@ Sample: NW1_sample.pdf
 
 #### 法例
 
-《公司(清盤及雜項條文)條例》(第32章)：自動清盤的特別決議、有償債能力證明書、清盤人的委任及職責、憲報公告、最後會議及解散。
-
-《公司條例》(第622章)：
-
-| 條文 | 內容 |
-| --- | --- |
-| [第622(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 自動清盤的決議是公司必須送交登記的決議之一 |
-| [第622(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 文本必須在決議通過後的15日內送交 |
-| [第564(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 特別決議以最少75%的多數票通過 |
-| [第750(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 撤銷註冊的條件，這是結束沒有債項的公司的另一方法 |
-
-#### 表格樣本：表格NW1
-
-Sample: NW1_sample.pdf
-
-| 表格NW1的欄目 | 填寫內容 |
-| --- | --- |
-| 商業登記號碼 Business Registration Number | 商業登記號碼的首8位數字 |
-| 1 公司名稱 Company Name | 與公司註冊證明書或公司更改名稱證明書上的名稱完全相同 |
-| 2 證明書 Certificate | 董事的意見，即公司能夠在清盤開始後不超過12個月內償還全部債項 |
-| 附表1 Schedule 1 | 公司在證明書前的最近日期的資產及債項說明 |
-| 姓名、簽署及日期 | 每名作出證明書的董事的姓名及簽署，以及日期 |
+Cap. 622: 第622(1)條, 第622(2)條, 第564(1)條, 第750(2)條

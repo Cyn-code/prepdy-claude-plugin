@@ -47,25 +47,7 @@ Example: if the members declare a final dividend on 30 June with a payment date 
 
 #### LAW
 
-Companies Ordinance (Cap. 622):
-
-| Section | What it says |
-| --- | --- |
-| [s.297(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A company can make a distribution only out of profits available for distribution |
-| [s.297(2)](https://www.elegislation.gov.hk/hk/cap622!en) | Profits available for distribution are the accumulated realized profits less the accumulated realized losses |
-| [s.301(2)](https://www.elegislation.gov.hk/hk/cap622!en) | A member who knows that a cash distribution is unlawful must pay it back |
-| [s.302](https://www.elegislation.gov.hk/hk/cap622!en) | The amount of a distribution is decided from the financial statements that the law specifies |
-| [s.304(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The usual financial statements are those for the previous financial year |
-| [s.305(1)](https://www.elegislation.gov.hk/hk/cap622!en) | Interim financial statements are used when the last annual financial statements do not support the distribution |
-
-Model Articles for Private Companies Limited by Shares (Cap. 622H, Schedule 2). These rules apply if the articles of the company use the model articles:
-
-| Model article | What it says |
-| --- | --- |
-| [model article 73(1)](https://www.elegislation.gov.hk/hk/cap622H!en) | The members declare a dividend at a general meeting, and it must not be more than the amount that the directors recommend |
-| [model article 73(2)](https://www.elegislation.gov.hk/hk/cap622H!en) | The directors can pay interim dividends that the profits justify |
-| [model article 73(3)](https://www.elegislation.gov.hk/hk/cap622H!en) | A dividend can be paid only out of profits |
-| [model article 74(1)](https://www.elegislation.gov.hk/hk/cap622H!en) | How the company pays a dividend: to a bank account or by cheque |
+Cap. 622: s.297(1), s.297(2), s.301(2), s.302, s.304(1), s.305(1), Model article, model article 73(1), model article 73(2), model article 73(3), model article 74(1)
 
 ### 中文（繁體）
 
@@ -108,22 +90,4 @@ Model Articles for Private Companies Limited by Shares (Cap. 622H, Schedule 2). 
 
 #### 法例
 
-《公司條例》(第622章)：
-
-| 條文 | 內容 |
-| --- | --- |
-| [第297(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司只可從可供分派的利潤中作出分派 |
-| [第297(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 可供分派的利潤，是累積的已實現利潤減去累積的已實現虧損 |
-| [第301(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 股東如知悉現金分派屬不合法，必須退還該分派 |
-| [第302條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 分派的款額根據法例指明的財務報表決定 |
-| [第304(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 通常使用的財務報表是上一財政年度的財務報表 |
-| [第305(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 如最近一份周年財務報表不足以支持分派，則使用中期財務報表 |
-
-《私人股份有限公司的章程細則範本》(第622H章附表2)。如公司的章程細則採用章程細則範本，以下規則適用：
-
-| 章程細則範本 | 內容 |
-| --- | --- |
-| [章程細則範本第73(1)條](https://www.elegislation.gov.hk/hk/cap622H!zh-Hant-HK) | 股東在股東大會上宣布分派股息，股息不得超過董事建議的款額 |
-| [章程細則範本第73(2)條](https://www.elegislation.gov.hk/hk/cap622H!zh-Hant-HK) | 董事可派付以利潤而論屬有理可據的中期股息 |
-| [章程細則範本第73(3)條](https://www.elegislation.gov.hk/hk/cap622H!zh-Hant-HK) | 股息只可從利潤中派付 |
-| [章程細則範本第74(1)條](https://www.elegislation.gov.hk/hk/cap622H!zh-Hant-HK) | 公司派付股息的方法：轉帳至銀行戶口或以支票支付 |
+Cap. 622: 第297(1)條, 第297(2)條, 第301(2)條, 第302條, 第304(1)條, 第305(1)條, 章程細則範本, 章程細則範本第73(1)條, 章程細則範本第73(2)條, 章程細則範本第73(3)條, 章程細則範本第74(1)條

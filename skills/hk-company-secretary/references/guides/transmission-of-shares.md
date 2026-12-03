@@ -46,26 +46,7 @@ Example: if the personal representative sends the request on 1 June, the company
 
 #### LAW
 
-Companies Ordinance (Cap. 622):
-
-| Section | What it says |
-| --- | --- |
-| [s.153](https://www.elegislation.gov.hk/hk/cap622!en) | A transfer by the personal representative of a member who died is valid |
-| [s.158(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must register the person, or send a notice of refusal, not later than 2 months after the written request |
-| [s.158(4)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must give the reasons for a refusal, or register the person, not later than 28 days after a request |
-| [s.158(5)](https://www.elegislation.gov.hk/hk/cap622!en) | The fine for the company and for each responsible person |
-| [s.159(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The person can apply to the Court if the company refuses |
-| [s.160(2)](https://www.elegislation.gov.hk/hk/cap622!en) | A first right to buy in the articles applies to the person who gets the shares |
-| [s.161](https://www.elegislation.gov.hk/hk/cap622!en) | The company must accept a document that is by law sufficient evidence of the grant |
-| [s.455(4)](https://www.elegislation.gov.hk/hk/cap622!en) | When the sole director dies, the reserve director is a director |
-
-Model Articles for Private Companies Limited by Shares (Cap. 622H, Schedule 2). These rules apply if the articles of the company use the model articles:
-
-| Model article | What it says |
-| --- | --- |
-| [model article 65](https://www.elegislation.gov.hk/hk/cap622H!en) | When a member dies, the company recognises only the personal representative, or the other joint holders |
-| [model article 66(1)](https://www.elegislation.gov.hk/hk/cap622H!en) | The person can choose to become the holder or to transfer the share to another person |
-| [model article 67(2)](https://www.elegislation.gov.hk/hk/cap622H!en) | The directors must register the person, or send a notice of refusal, not later than 2 months after the notice |
+Cap. 622: s.153, s.158(2), s.158(4), s.158(5), s.159(1), s.160(2), s.161, s.455(4), Model article, model article 65, model article 66(1), model article 67(2)
 
 ### 中文（繁體）
 
@@ -107,23 +88,4 @@ Model Articles for Private Companies Limited by Shares (Cap. 622H, Schedule 2). 
 
 #### 法例
 
-《公司條例》(第622章)：
-
-| 條文 | 內容 |
-| --- | --- |
-| [第153條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 已去世股東的遺產代理人作出的轉讓屬有效 |
-| [第158(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須在收到書面要求後的2個月內登記該人，或送交拒絕登記通知 |
-| [第158(4)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須在收到要求後的28日內說明拒絕的理由，或登記該人 |
-| [第158(5)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司及每名責任人的罰款 |
-| [第159(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 如公司拒絕，該人可向法院申請 |
-| [第160(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 章程細則內的優先購買權，適用於獲得股份的人 |
-| [第161條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須接受在法律上足以證明該授予的文件 |
-| [第455(4)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 唯一董事去世時，備任董事即為董事 |
-
-《私人股份有限公司的章程細則範本》(第622H章附表2)。如公司的章程細則採用章程細則範本，以下規則適用：
-
-| 章程細則範本 | 內容 |
-| --- | --- |
-| [章程細則範本第65條](https://www.elegislation.gov.hk/hk/cap622H!zh-Hant-HK) | 股東去世時，公司只承認遺產代理人，或其他聯名持有人 |
-| [章程細則範本第66(1)條](https://www.elegislation.gov.hk/hk/cap622H!zh-Hant-HK) | 該人可選擇成為持有人，或把股份轉讓給另一人 |
-| [章程細則範本第67(2)條](https://www.elegislation.gov.hk/hk/cap622H!zh-Hant-HK) | 董事必須在收到通知後的2個月內登記該人，或送交拒絕登記通知 |
+Cap. 622: 第153條, 第158(2)條, 第158(4)條, 第158(5)條, 第159(1)條, 第160(2)條, 第161條, 第455(4)條, 章程細則範本, 章程細則範本第65條, 章程細則範本第66(1)條, 章程細則範本第67(2)條

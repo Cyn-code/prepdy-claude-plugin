@@ -51,34 +51,7 @@ Example: if the re-domiciliation date is 1 June, send Form NNC3RD and Form NSC21
 
 #### LAW
 
-Companies Ordinance (Cap. 622):
-
-| Section | What it says |
-| --- | --- |
-| [s.820B(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The types of company that a non-Hong Kong corporation can apply to be registered as |
-| [s.820B(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The application is a re-domiciliation form with a copy of the proposed articles |
-| [s.820C(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The Registrar can register the applicant on payment of the fee |
-| [s.820D(1)](https://www.elegislation.gov.hk/hk/cap622!en) | Registration does not make a new legal entity and does not affect the contracts, the property or the debts |
-| [s.820E(3)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must be deregistered in its place of incorporation, and send proof, not later than 120 days after the re-domiciliation date |
-| [s.820E(5)](https://www.elegislation.gov.hk/hk/cap622!en) | The Registrar can extend the time |
-| [s.820F(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The Registrar can cancel the registration if the company does not deregister |
-| [s.820G(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A consent of a director must be sent not later than 15 days after the re-domiciliation date |
-| [s.820G(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The fine when the consent is late |
-| [s.820H(2)](https://www.elegislation.gov.hk/hk/cap622!en) | A return of the share capital and the members must be sent not later than 15 days after the re-domiciliation date |
-
-#### FORM SAMPLE: Form NNC6
-
-Sample: NNC6(private)_Specimen-e.pdf
-
-| Box on Form NNC6 | What to write |
-| --- | --- |
-| 1 Particulars of the Applicant | The name, the place of incorporation, and whether it is a registered non-Hong Kong company or a listed company |
-| 2 Particulars of Issued Shares | For each class at the latest date: the number of shares, the currency, the total amount, the amount paid and the amount not paid |
-| Proposed name and type of company | The name for the company in Hong Kong, and a tick for a private or a public company |
-| Registered office in Hong Kong | The full address in Hong Kong |
-| Company secretary and directors | The details of the company secretary and of each director, with the consent of each director |
-| Statements and documents | The statements that the law requires, and the list of the documents sent with the form |
-| Signed, Name, Date | The signature of a director of the applicant |
+Cap. 622: s.820B(1), s.820B(2), s.820C(1), s.820D(1), s.820E(3), s.820E(5), s.820F(2), s.820G(1), s.820G(2), s.820H(2)
 
 ### 中文（繁體）
 
@@ -125,31 +98,4 @@ Sample: NNC6(private)_Specimen-e.pdf
 
 #### 法例
 
-《公司條例》(第622章)：
-
-| 條文 | 內容 |
-| --- | --- |
-| [第820B(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 非香港法團可申請註冊成為的公司類別 |
-| [第820B(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 申請須以遷冊表格提出，並附上建議的章程細則的文本 |
-| [第820C(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 處長可在費用繳付後把申請人註冊 |
-| [第820D(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 註冊不產生新的法律實體，亦不影響合約、財產或債項 |
-| [第820E(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須在遷冊日期後的120日內在成立為法團的地方撤銷註冊，並送交證明 |
-| [第820E(5)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 處長可延長時間 |
-| [第820F(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 如公司沒有撤銷註冊，處長可取消其註冊 |
-| [第820G(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 董事的同意書必須在遷冊日期後的15日內送交 |
-| [第820G(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 同意書逾期的罰款 |
-| [第820H(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 股本及股東的申報表必須在遷冊日期後的15日內送交 |
-
-#### 表格樣本：表格NNC6
-
-Sample: NNC6(private)_Specimen-c.pdf
-
-| 表格NNC6的欄目 | 填寫內容 |
-| --- | --- |
-| 1 申請人的詳情 Particulars of the Applicant | 名稱、成立為法團的地方，以及是否註冊非香港公司或上市公司 |
-| 2 已發行股份的詳情 Particulars of Issued Shares | 每一類別在最近日期的股份數目、貨幣、總款額、已繳款額及未繳款額 |
-| 擬採用的公司名稱及公司類別 | 公司在香港的名稱，並在私人公司或公眾公司加上剔號 |
-| 在香港的註冊辦事處 | 香港的完整地址 |
-| 公司秘書及董事 | 公司秘書及每名董事的詳情，連同每名董事的同意 |
-| 陳述及文件 | 法律規定的陳述，以及隨表格送交的文件清單 |
-| 簽署、姓名、日期 Signed, Name, Date | 申請人一名董事的簽署 |
+Cap. 622: 第820B(1)條, 第820B(2)條, 第820C(1)條, 第820D(1)條, 第820E(3)條, 第820E(5)條, 第820F(2)條, 第820G(1)條, 第820G(2)條, 第820H(2)條

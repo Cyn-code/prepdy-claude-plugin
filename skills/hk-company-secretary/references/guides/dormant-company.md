@@ -47,19 +47,7 @@ Example: if the members pass the special resolution on 1 June and the Registrar 
 
 #### LAW
 
-Companies Ordinance (Cap. 622):
-
-| Section | What it says |
-| --- | --- |
-| [s.5(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A qualified private company is dormant when it passes the special resolution and the resolution is delivered to the Registrar |
-| [s.5(2)](https://www.elegislation.gov.hk/hk/cap622!en) | What the special resolution must say |
-| [s.5(5)](https://www.elegislation.gov.hk/hk/cap622!en) | The dormant status stops by a special resolution, or when there is an accounting transaction |
-| [s.5(7)](https://www.elegislation.gov.hk/hk/cap622!en) | The companies that cannot be dormant |
-| [s.447(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A dormant company does not need to prepare financial statements or appoint an auditor |
-| [s.447(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The personal liability of the directors and the members after an accounting transaction |
-| [s.611(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A dormant company does not need to hold an annual general meeting |
-| [s.663(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A dormant company does not send an annual return |
-| [s.564(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A special resolution passes by a majority of at least 75% |
+Cap. 622: s.5(1), s.5(2), s.5(5), s.5(7), s.447(1), s.447(2), s.611(1), s.663(1), s.564(1)
 
 ### 中文（繁體）
 
@@ -102,16 +90,4 @@ Companies Ordinance (Cap. 622):
 
 #### 法例
 
-《公司條例》(第622章)：
-
-| 條文 | 內容 |
-| --- | --- |
-| [第5(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 合資格私人公司通過特別決議並把決議交付處長後，即成為不活動公司 |
-| [第5(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 特別決議必須載有的內容 |
-| [第5(5)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 不活動狀況因特別決議或因有會計交易而終止 |
-| [第5(7)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 不能成為不活動公司的公司 |
-| [第447(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 不活動公司無須擬備財務報表或委任核數師 |
-| [第447(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 有會計交易後董事及股東的個人法律責任 |
-| [第611(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 不活動公司無須舉行股東周年大會 |
-| [第663(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 不活動公司無須送交周年申報表 |
-| [第564(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 特別決議以最少75%的多數票通過 |
+Cap. 622: 第5(1)條, 第5(2)條, 第5(5)條, 第5(7)條, 第447(1)條, 第447(2)條, 第611(1)條, 第663(1)條, 第564(1)條

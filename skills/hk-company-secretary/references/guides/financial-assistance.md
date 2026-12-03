@@ -48,32 +48,7 @@ Example: if the members pass the ordinary resolution on 1 June, the company give
 
 #### LAW
 
-Companies Ordinance (Cap. 622):
-
-| Section | What it says |
-| --- | --- |
-| [s.275(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A company or its subsidiary must not give financial assistance for the purchase of shares in the company, except as this Division allows |
-| [s.276](https://www.elegislation.gov.hk/hk/cap622!en) | A breach does not by itself make the assistance or a related transaction invalid |
-| [s.277](https://www.elegislation.gov.hk/hk/cap622!en) | The general exceptions |
-| [s.283(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The procedure for assistance of not more than 5% of the paid up share capital and reserves |
-| [s.283(4)](https://www.elegislation.gov.hk/hk/cap622!en) | The notice and the solvency statement must go to each member not later than 15 days after the assistance |
-| [s.284(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The procedure with a written resolution of all the members |
-| [s.285(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The procedure with an ordinary resolution, and the assistance not less than 28 days after the resolution |
-| [s.285(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The notice and the solvency statement must go to each member at least 14 days before the resolution |
-| [s.286(1)](https://www.elegislation.gov.hk/hk/cap622!en) | Members with at least 5% of the votes can apply to the Court not later than 28 days after the resolution |
-| [s.206(4)](https://www.elegislation.gov.hk/hk/cap622!en) | The specified form is not necessary for a solvency statement for financial assistance |
-| [s.207](https://www.elegislation.gov.hk/hk/cap622!en) | The offence of a solvency statement without reasonable grounds |
-
-#### FORM SAMPLE: Form NSC9
-
-Sample: NSC9_sample.pdf
-
-| Box on Form NSC9 | What to write |
-| --- | --- |
-| Business Registration Number | The first 8 digits of the business registration number |
-| 1 Company Name | The name exactly as on the Certificate of Incorporation or the Certificate of Change of Name |
-| 2 Notice | The details of the application to the Court to restrain the financial assistance |
-| Signed, Name, Date | The signature and name of a director or the company secretary |
+Cap. 622: s.275(1), s.276, s.277, s.283(1), s.283(4), s.284(1), s.285(1), s.285(2), s.286(1), s.206(4), s.207
 
 ### 中文（繁體）
 
@@ -116,29 +91,4 @@ Sample: NSC9_sample.pdf
 
 #### 法例
 
-《公司條例》(第622章)：
-
-| 條文 | 內容 |
-| --- | --- |
-| [第275(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 除本分部容許外，公司或其附屬公司不得為購買公司的股份而提供資助 |
-| [第276條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 違反規定本身不會令資助或相關交易無效 |
-| [第277條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 一般例外情況 |
-| [第283(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 資助不超過已繳足股本及儲備的5%的程序 |
-| [第283(4)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 通知及償付能力陳述必須在資助後的15日內送交每名股東 |
-| [第284(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 以全體股東的書面決議批准的程序 |
-| [第285(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 以普通決議批准的程序，而資助須在決議後不少於28日才提供 |
-| [第285(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 通知及償付能力陳述必須在決議前最少14日送交每名股東 |
-| [第286(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 持有最少5%表決權的股東可在決議後的28日內向法院提出申請 |
-| [第206(4)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 資助的償付能力陳述無須符合指明格式 |
-| [第207條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 沒有合理理由而作出償付能力陳述的罪行 |
-
-#### 表格樣本：表格NSC9
-
-Sample: NSC9_sample.pdf
-
-| 表格NSC9的欄目 | 填寫內容 |
-| --- | --- |
-| 商業登記號碼 Business Registration Number | 商業登記號碼的首8位數字 |
-| 1 公司名稱 Company Name | 與公司註冊證明書或公司更改名稱證明書上的名稱完全相同 |
-| 2 通知 Notice | 向法院申請禁止提供資助的詳情 |
-| 簽署、姓名、日期 Signed, Name, Date | 一名董事或公司秘書的簽署及姓名 |
+Cap. 622: 第275(1)條, 第276條, 第277條, 第283(1)條, 第283(4)條, 第284(1)條, 第285(1)條, 第285(2)條, 第286(1)條, 第206(4)條, 第207條

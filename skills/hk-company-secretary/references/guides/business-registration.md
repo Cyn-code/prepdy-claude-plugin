@@ -47,46 +47,7 @@ Example: if the business address changes on 1 June, tell the Business Registrati
 
 #### LAW
 
-Companies Ordinance (Cap. 622):
-
-| Section | What it says |
-| --- | --- |
-| [s.659(1)](https://www.elegislation.gov.hk/hk/cap622!en) | Regulations can require a company to show its name in set places and on set documents |
-| [s.660](https://www.elegislation.gov.hk/hk/cap622!en) | A company that does not obey the regulations, and each responsible person, commits an offence |
-| [s.661](https://www.elegislation.gov.hk/hk/cap622!en) | A person who signs a cheque or an order without the correct company name is personally liable if the company does not pay |
-
-Companies (Disclosure of Company Name and Liability Status) Regulation (Cap. 622B): the places and the documents where the company must show its name.
-
-Business Registration Ordinance (Cap. 310): the business registration of each company, the certificate, the fee and levy, and the notice of changes.
-
-#### FORM SAMPLE 1: Form IRBR1
-
-Sample: IRBR1_sample.pdf
-
-| Box on Form IRBR1 | What to write |
-| --- | --- |
-| Election for a 3-year certificate | Put a tick in "Yes" for a certificate for 3 years (put a tick in "No" for a certificate for 1 year) |
-
-#### FORM SAMPLE 2: Form IRBR2
-
-Sample: IRBR2_sample.pdf
-
-| Box on Form IRBR2 | What to write |
-| --- | --- |
-| Already registered under the Business Registration Ordinance | Put a tick in "Yes" and write the business registration number, or put a tick in "No" |
-| Name of business | Fill in only if the business name is different from the company name |
-| Description and nature of business | The business that the company does in Hong Kong |
-| Date of commencement of business | The date when the business starts in Hong Kong |
-| Election for a 3-year certificate | Put a tick in "Yes" or "No" |
-
-#### FORM SAMPLE 3: Form IRBR5
-
-Sample: IRBR5_sample.pdf
-
-| Box on Form IRBR5 | What to write |
-| --- | --- |
-| Already registered under the Business Registration Ordinance | Put a tick in "Yes" and write the business registration number, or put a tick in "No" |
-| Election for a 3-year certificate | Put a tick in "Yes" or "No" |
+Cap. 622: s.659(1), s.660, s.661
 
 ### 中文（繁體）
 
@@ -129,43 +90,4 @@ Sample: IRBR5_sample.pdf
 
 #### 法例
 
-《公司條例》(第622章)：
-
-| 條文 | 內容 |
-| --- | --- |
-| [第659(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 規例可規定公司在訂明的地點及文件上顯示其名稱 |
-| [第660條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司如不遵守規例，公司及每名責任人均屬犯罪 |
-| [第661條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 任何人簽署沒有正確公司名稱的支票或訂單，如公司沒有付款，該人須承擔個人法律責任 |
-
-《公司(披露公司名稱及是否有限公司)規例》(第622B章)：公司必須顯示其名稱的地點及文件。
-
-《商業登記條例》(第310章)：每間公司的商業登記、商業登記證、費用及徵費，以及更改資料的通知。
-
-#### 表格樣本1：表格IRBR1
-
-Sample: IRBR1_sample.pdf
-
-| 表格IRBR1的欄目 | 填寫內容 |
-| --- | --- |
-| 選擇3年有效期的商業登記證 Election for a 3-year certificate | 如要3年的商業登記證，在「是」加上剔號（如要1年的，在「否」加上剔號） |
-
-#### 表格樣本2：表格IRBR2
-
-Sample: IRBR2_sample.pdf
-
-| 表格IRBR2的欄目 | 填寫內容 |
-| --- | --- |
-| 已根據《商業登記條例》登記 Already registered under the Business Registration Ordinance | 在「是」加上剔號並填寫商業登記號碼，或在「否」加上剔號 |
-| 業務名稱 Name of business | 只在業務名稱與公司名稱不同時填寫 |
-| 業務描述及業務性質 Description and nature of business | 公司在香港經營的業務 |
-| 開業日期 Date of commencement of business | 在香港開始營業的日期 |
-| 選擇3年有效期的商業登記證 Election for a 3-year certificate | 在「是」或「否」加上剔號 |
-
-#### 表格樣本3：表格IRBR5
-
-Sample: IRBR5_sample.pdf
-
-| 表格IRBR5的欄目 | 填寫內容 |
-| --- | --- |
-| 已根據《商業登記條例》登記 Already registered under the Business Registration Ordinance | 在「是」加上剔號並填寫商業登記號碼，或在「否」加上剔號 |
-| 選擇3年有效期的商業登記證 Election for a 3-year certificate | 在「是」或「否」加上剔號 |
+Cap. 622: 第659(1)條, 第660條, 第661條

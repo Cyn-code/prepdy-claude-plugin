@@ -46,33 +46,7 @@ Example: if the company allots debentures on 1 June, send Form NDB1 on or before
 
 #### LAW
 
-Companies Ordinance (Cap. 622):
-
-| Section | What it says |
-| --- | --- |
-| [s.308(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A company that issues a series of debentures that are not transferable by delivery must keep a register of debenture holders |
-| [s.308(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The register shows the name and address of each holder, the amount held, and the dates when a person starts and stops as a holder |
-| [s.309(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must send a notice not later than 15 days after the register is first kept at a place |
-| [s.310(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A member can read the register without a fee |
-| [s.312(2)](https://www.elegislation.gov.hk/hk/cap622!en) | A notice of a branch register must be sent not later than 15 days after the company starts to keep it |
-| [s.316(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must send a return not later than one month after an allotment of debentures |
-| [s.316(3)](https://www.elegislation.gov.hk/hk/cap622!en) | The fine for the company and for each responsible person |
-| [s.317(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must write the allotment in the register not later than 2 months after the allotment |
-| [s.318(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The debentures or certificates must be ready not later than 2 months after the allotment |
-| [s.335(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A charge that the company creates must be registered |
-
-#### FORM SAMPLE: Form NDB1
-
-Sample: NDB1_sample.pdf
-
-| Box on Form NDB1 | What to write |
-| --- | --- |
-| Business Registration Number | The first 8 digits of the business registration number |
-| 1 Company Name | The name exactly as on the Certificate of Incorporation or the Certificate of Change of Name |
-| 2 Details of this Allotment | The currency and the amount of the debentures, the date of allotment and the date of redemption |
-| 3 Details of Allottee(s) | A tick to show that the names are in the Schedule, or that the debentures are transferable by delivery |
-| Schedule | The name and the address of each person who takes debentures, and the amount |
-| Signed, Name, Date | The signature and name of a director or the company secretary, with the title that does not apply deleted |
+Cap. 622: s.308(1), s.308(2), s.309(2), s.310(1), s.312(2), s.316(1), s.316(3), s.317(1), s.318(1), s.335(1)
 
 ### 中文（繁體）
 
@@ -113,30 +87,4 @@ Sample: NDB1_sample.pdf
 
 #### 法例
 
-《公司條例》(第622章)：
-
-| 條文 | 內容 |
-| --- | --- |
-| [第308(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司如發行一系列不可藉交付而轉讓的債權證，必須備存債權證持有人登記冊 |
-| [第308(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 登記冊須載有每名持有人的姓名或名稱及地址、所持款額，以及該人成為和不再是持有人的日期 |
-| [第309(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須在登記冊首次備存於某地方後的15日內送交通知 |
-| [第310(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 股東可免費查閱登記冊 |
-| [第312(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 登記支冊的通知必須在公司開始備存後的15日內送交 |
-| [第316(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須在配發債權證後的一個月內送交申報表 |
-| [第316(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司及每名責任人的罰款 |
-| [第317(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須在配發後的2個月內把該項配發記入登記冊 |
-| [第318(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 債權證或證明書必須在配發後的2個月內製成 |
-| [第335(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司設立的押記必須登記 |
-
-#### 表格樣本：表格NDB1
-
-Sample: NDB1_sample.pdf
-
-| 表格NDB1的欄目 | 填寫內容 |
-| --- | --- |
-| 商業登記號碼 Business Registration Number | 商業登記號碼的首8位數字 |
-| 1 公司名稱 Company Name | 與公司註冊證明書或公司更改名稱證明書上的名稱完全相同 |
-| 2 是次配發的詳情 Details of this Allotment | 債權證的貨幣及款額、配發日期及贖回日期 |
-| 3 獲配發者的詳情 Details of Allottee(s) | 加上剔號，顯示姓名或名稱載於附表，或債權證可藉交付而轉讓 |
-| 附表 Schedule | 每名承購債權證的人的姓名或名稱、地址及款額 |
-| 簽署、姓名、日期 Signed, Name, Date | 一名董事或公司秘書的簽署及姓名，並刪去不適用的職銜 |
+Cap. 622: 第308(1)條, 第308(2)條, 第309(2)條, 第310(1)條, 第312(2)條, 第316(1)條, 第316(3)條, 第317(1)條, 第318(1)條, 第335(1)條

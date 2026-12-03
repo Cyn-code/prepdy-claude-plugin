@@ -43,46 +43,7 @@ Example: if the address changes on 1 June, send the form on or before 16 June.
 
 #### LAW
 
-Companies Ordinance (Cap. 622):
-
-| Section | What it says |
-| --- | --- |
-| [s.658(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A company must have a registered office in Hong Kong |
-| [s.658(3)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must send a notice of the change not later than 15 days after the change |
-| [s.658(4)](https://www.elegislation.gov.hk/hk/cap622!en) | A new address in the annual return does not satisfy s.658(3) |
-| [s.658(5)](https://www.elegislation.gov.hk/hk/cap622!en) | The fine for the company and for each responsible person |
-| [s.628(3)](https://www.elegislation.gov.hk/hk/cap622!en) | Register of members: the company must send a notice when the place of the register changes, but this does not apply when only the registered office address changes |
-| [s.641(5)](https://www.elegislation.gov.hk/hk/cap622!en) | Register of directors: the same rule |
-| [s.648(5)](https://www.elegislation.gov.hk/hk/cap622!en) | Register of company secretaries: the same rule |
-
-#### FORM SAMPLE 1: Form NR1
-
-Sample: NR1_Specimen-e.pdf
-
-| Box on Form NR1 | What to write |
-| --- | --- |
-| Business Registration Number | The first 8 digits of the business registration number |
-| 1 Company Name | The name exactly as on the Certificate of Incorporation or the Certificate of Change of Name |
-| 2(a) New Address of Registered Office | The full new address in Hong Kong: flat, floor and block, building, street, district |
-| Effective Date | The date of the change (day, month, year) |
-| 2(b) and 2(c) | Fill these in only if the email address or the telephone number of the company also changes |
-| Signed, Name, Date | The signature and name of a director or the company secretary, with the title that does not apply deleted |
-| Presentor's Reference | The name, address and telephone number of the person who sends the form |
-
-#### FORM SAMPLE 2: Form NR2
-
-Sample: NR2
-
-| Box on Form NR2 | What to write |
-| --- | --- |
-| Business Registration Number | The first 8 digits of the business registration number |
-| 1 Company Name | The name exactly as on the Certificate of Incorporation or the Certificate of Change of Name |
-| 2 Registers and Company Records | Put a tick for each register or record that moves (examples: Register of Members, Register of Directors, Register of Company Secretaries, Significant Controllers Register) |
-| Location (Other than Registered Office) | Tick this box if the new place is not the registered office (write the full address in Hong Kong) |
-| Changed to be Kept at Registered Office | Tick this box if the registers move to the registered office (do not write an address) |
-| Effective Date | The date when the registers move (day, month, year) |
-| Continuation Sheet | Use it if the registers are at more than one place |
-| Signed, Name, Date | The signature and name of a director or the company secretary, with the titles that do not apply deleted |
+Cap. 622: s.658(1), s.658(3), s.658(4), s.658(5), s.628(3), s.641(5), s.648(5)
 
 ### 中文（繁體）
 
@@ -120,43 +81,4 @@ Sample: NR2
 
 #### 法例
 
-《公司條例》(第622章)：
-
-| 條文 | 內容 |
-| --- | --- |
-| [第658(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須在香港有註冊辦事處 |
-| [第658(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須在地址更改後的15日內送交更改通知 |
-| [第658(4)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 在周年申報表填寫新地址，不算履行第658(3)條的責任 |
-| [第658(5)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司及每名責任人的罰款 |
-| [第628(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 股東登記冊：備存登記冊的地點更改時，公司必須送交通知，但如只是註冊辦事處地址更改，此項不適用 |
-| [第641(5)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 董事登記冊：相同的規則 |
-| [第648(5)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司秘書登記冊：相同的規則 |
-
-#### 表格樣本1：表格NR1
-
-Sample: NR1_Specimen-c.pdf
-
-| 表格NR1的欄目 | 填寫內容 |
-| --- | --- |
-| 商業登記號碼 Business Registration Number | 商業登記號碼的首8位數字 |
-| 1 公司名稱 Company Name | 與公司註冊證明書或公司更改名稱證明書上的名稱完全相同 |
-| 2(a) 註冊辦事處的新地址 New Address of Registered Office | 在香港的完整新地址：室、樓及座，大廈，街道，地區 |
-| 生效日期 Effective Date | 更改的日期（日、月、年） |
-| 2(b) 及 2(c) | 只在公司的電郵地址或電話號碼同時更改時填寫 |
-| 簽署、姓名、日期 Signed, Name, Date | 一名董事或公司秘書的簽署及姓名，並刪去不適用的職銜 |
-| 提交人資料 Presentor's Reference | 送交表格的人的姓名、地址及電話號碼 |
-
-#### 表格樣本2：表格NR2
-
-Sample: NR2
-
-| 表格NR2的欄目 | 填寫內容 |
-| --- | --- |
-| 商業登記號碼 Business Registration Number | 商業登記號碼的首8位數字 |
-| 1 公司名稱 Company Name | 與公司註冊證明書或公司更改名稱證明書上的名稱完全相同 |
-| 2 登記冊及公司紀錄 Registers and Company Records | 在每一項搬遷的登記冊或紀錄加上剔號（例子：股東登記冊、董事登記冊、公司秘書登記冊、重要控制人登記冊） |
-| 備存地點(註冊辦事處以外) Location (Other than Registered Office) | 如新地點不是註冊辦事處，在此方格加上剔號（填寫在香港的完整地址） |
-| 轉為備存於註冊辦事處 Changed to be Kept at Registered Office | 如登記冊搬到註冊辦事處，在此方格加上剔號（不要填寫地址） |
-| 生效日期 Effective Date | 登記冊搬遷的日期（日、月、年） |
-| 續頁 Continuation Sheet | 如登記冊備存於多於一個地點，使用續頁 |
-| 簽署、姓名、日期 Signed, Name, Date | 一名董事或公司秘書的簽署及姓名，並刪去不適用的職銜 |
+Cap. 622: 第658(1)條, 第658(3)條, 第658(4)條, 第658(5)條, 第628(3)條, 第641(5)條, 第648(5)條

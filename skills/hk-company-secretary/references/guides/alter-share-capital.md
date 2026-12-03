@@ -50,34 +50,7 @@ Example: if the members approve a subdivision of the shares on 1 June, send Form
 
 #### LAW
 
-Companies Ordinance (Cap. 622):
-
-| Section | What it says |
-| --- | --- |
-| [s.170(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The ways in which a limited company can alter its share capital |
-| [s.170(3)](https://www.elegislation.gov.hk/hk/cap622!en) | A conversion or a cancellation of shares needs a resolution of the company |
-| [s.170(5)](https://www.elegislation.gov.hk/hk/cap622!en) | The unpaid amount on converted shares is divided equally among the new shares |
-| [s.171(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must send a notice not later than one month after the alteration |
-| [s.171(3)](https://www.elegislation.gov.hk/hk/cap622!en) | No notice under this section for an allotment of shares |
-| [s.171(4)](https://www.elegislation.gov.hk/hk/cap622!en) | The fine for the company and for each responsible person |
-| [s.172(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A company can redenominate its share capital by a resolution |
-| [s.172(3)](https://www.elegislation.gov.hk/hk/cap622!en) | A redenomination does not affect the rights or the duties of the members |
-| [s.173(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must send a notice not later than one month after the resolution |
-| [s.201(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The contents of a statement of capital |
-
-#### FORM SAMPLE: Form NSC11
-
-Sample: NSC11_sample.pdf
-
-| Box on Form NSC11 | What to write |
-| --- | --- |
-| Business Registration Number | The first 8 digits of the business registration number |
-| 1 Company Name | The name exactly as on the Certificate of Incorporation or the Certificate of Change of Name |
-| 2A Effective Date | The date of the alteration (day, month, year) |
-| 2B Details of Alteration | A tick for the type of alteration, and the amount of the increase if the issued share capital increases |
-| 3A Share Capital | For each class after the change: the currency, the total number of issued shares, the total amount, the amount paid and the amount not paid |
-| 3B Particulars of Rights Attached to Shares | Only if the company has more than one class of shares |
-| Signed, Name, Date | The signature and name of a director or the company secretary, with the title that does not apply deleted |
+Cap. 622: s.170(2), s.170(3), s.170(5), s.171(1), s.171(3), s.171(4), s.172(1), s.172(3), s.173(1), s.201(2)
 
 ### 中文（繁體）
 
@@ -122,31 +95,4 @@ Sample: NSC11_sample.pdf
 
 #### 法例
 
-《公司條例》(第622章)：
-
-| 條文 | 內容 |
-| --- | --- |
-| [第170(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 有限公司可更改其股本的方式 |
-| [第170(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 轉換或註銷股份需要公司的決議 |
-| [第170(5)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 被轉換股份的未繳款額須平均分配予新股份 |
-| [第171(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須在更改後的一個月內送交通知 |
-| [第171(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 配發股份無須根據本條送交通知 |
-| [第171(4)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司及每名責任人的罰款 |
-| [第172(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司可藉決議重訂其股本的幣值 |
-| [第172(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 重訂幣值不影響股東的權利或義務 |
-| [第173(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須在決議通過後的一個月內送交通知 |
-| [第201(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 股本說明的內容 |
-
-#### 表格樣本：表格NSC11
-
-Sample: NSC11_sample.pdf
-
-| 表格NSC11的欄目 | 填寫內容 |
-| --- | --- |
-| 商業登記號碼 Business Registration Number | 商業登記號碼的首8位數字 |
-| 1 公司名稱 Company Name | 與公司註冊證明書或公司更改名稱證明書上的名稱完全相同 |
-| 2A 生效日期 Effective Date | 更改的日期（日、月、年） |
-| 2B 更改詳情 Details of Alteration | 就更改的類別加上剔號，如已發行股本增加，填寫增加的款額 |
-| 3A 股本 Share Capital | 更改後每一類別的貨幣、已發行股份總數、總款額、已繳款額及未繳款額 |
-| 3B 股份所附帶的權利的詳情 Particulars of Rights Attached to Shares | 只在公司有多於一個類別的股份時填寫 |
-| 簽署、姓名、日期 Signed, Name, Date | 一名董事或公司秘書的簽署及姓名，並刪去不適用的職銜 |
+Cap. 622: 第170(2)條, 第170(3)條, 第170(5)條, 第171(1)條, 第171(3)條, 第171(4)條, 第172(1)條, 第172(3)條, 第173(1)條, 第201(2)條

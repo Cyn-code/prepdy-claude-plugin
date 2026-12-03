@@ -47,19 +47,7 @@ Example: if the company wants to lend money to a director on 1 July, the members
 
 #### LAW
 
-Companies Ordinance (Cap. 622):
-
-| Section | What it says |
-| --- | --- |
-| [s.496(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The approval of the members must be a resolution passed before the transaction |
-| [s.496(2)](https://www.elegislation.gov.hk/hk/cap622!en) | A memorandum about the transaction must go to each member with the resolution or the notice of the meeting |
-| [s.500(1)](https://www.elegislation.gov.hk/hk/cap622!en) | Without the approval of its members, a company must not make a loan to a director or give a guarantee or a security for a loan to a director |
-| [s.505(1)](https://www.elegislation.gov.hk/hk/cap622!en) | Exception when the total value is not more than 5% of the net assets or of the called-up share capital |
-| [s.513(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A transaction without the approval is voidable by the company |
-| [s.521(1)](https://www.elegislation.gov.hk/hk/cap622!en) | Without the approval of its members, a company must not make a payment for loss of office to a director |
-| [s.525(1)](https://www.elegislation.gov.hk/hk/cap622!en) | Exception for payments of not more than HK$100,000 in total |
-| [s.534(1)](https://www.elegislation.gov.hk/hk/cap622!en) | Without the approval of its members, a company must not agree to a guaranteed term of employment of a director of more than 3 years |
-| [s.536(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A director with a material interest in a transaction with the company must declare it |
+Cap. 622: s.496(1), s.496(2), s.500(1), s.505(1), s.513(1), s.521(1), s.525(1), s.534(1), s.536(1)
 
 ### 中文（繁體）
 
@@ -102,16 +90,4 @@ Companies Ordinance (Cap. 622):
 
 #### 法例
 
-《公司條例》(第622章)：
-
-| 條文 | 內容 |
-| --- | --- |
-| [第496(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 股東的批准必須是在交易前通過的決議 |
-| [第496(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 關於交易的備忘錄必須連同決議或大會通知送交每名股東 |
-| [第500(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 未經股東批准，公司不得向董事貸款，或就給予董事的貸款作出擔保或提供保證 |
-| [第505(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 總值不超過淨資產或已催繳股本的5%的例外情況 |
-| [第513(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 未經批准的交易可由公司使其無效 |
-| [第521(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 未經股東批准，公司不得就失去職位向董事付款 |
-| [第525(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 合共不超過港幣100,000元的款項的例外情況 |
-| [第534(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 未經股東批准，公司不得同意董事的保證受僱任期超過3年 |
-| [第536(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 董事如在與公司訂立的交易中有具相當分量的利害關係，必須申報 |
+Cap. 622: 第496(1)條, 第496(2)條, 第500(1)條, 第505(1)條, 第513(1)條, 第521(1)條, 第525(1)條, 第534(1)條, 第536(1)條

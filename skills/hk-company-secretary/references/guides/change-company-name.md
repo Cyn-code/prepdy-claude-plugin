@@ -52,35 +52,7 @@ Example: if the members pass the special resolution on 1 June, send Form NNC2 on
 
 #### LAW
 
-Companies Ordinance (Cap. 622):
-
-| Section | What it says |
-| --- | --- |
-| [s.100(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A company must not be registered by a name that is the same as a name in the Index of Company Names, or by an offensive name |
-| [s.100(2)](https://www.elegislation.gov.hk/hk/cap622!en) | A name that suggests a connection with the Government needs the approval of the Registrar |
-| [s.102](https://www.elegislation.gov.hk/hk/cap622!en) | The name of a limited company must end with "Limited" or "有限公司" |
-| [s.107(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A company can change its name by a special resolution |
-| [s.107(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must send a notice not later than 15 days after the date of the special resolution |
-| [s.107(4)](https://www.elegislation.gov.hk/hk/cap622!en) | The change starts on the date of the certificate of change of name |
-| [s.107(5)](https://www.elegislation.gov.hk/hk/cap622!en) | The change does not affect the rights or the duties of the company |
-| [s.107(6)](https://www.elegislation.gov.hk/hk/cap622!en) | The fine for the company and for each responsible person |
-| [s.108(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The Registrar can direct a company to change a name that is the same as, or too like, another name |
-| [s.110(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The Registrar can change the name to the registration number if the company does not obey |
-| [s.564(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A special resolution needs a majority of at least 75% |
-| [s.622(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A special resolution to change the name is not one of the resolutions that the company must send for registration |
-
-#### FORM SAMPLE: Form NNC2
-
-Sample: NNC2_Specimen-e.pdf
-
-| Box on Form NNC2 | What to write |
-| --- | --- |
-| Business Registration Number | The first 8 digits of the business registration number |
-| 1 Existing Company Name | The English name and the Chinese name as they are now |
-| 2 Date of Special Resolution | The date when the members pass the special resolution (day, month, year) |
-| 3 Intended Company Name | The new English name, the new Chinese name, or the two |
-| Signed, Name, Date | The signature and name of a director or the company secretary, with the title that does not apply deleted |
-| Presentor's Reference | The name, address and telephone number of the person who sends the form |
+Cap. 622: s.100(1), s.100(2), s.102, s.107(1), s.107(2), s.107(4), s.107(5), s.107(6), s.108(1), s.110(2), s.564(1), s.622(1)
 
 ### 中文（繁體）
 
@@ -127,32 +99,4 @@ Sample: NNC2_Specimen-e.pdf
 
 #### 法例
 
-《公司條例》(第622章)：
-
-| 條文 | 內容 |
-| --- | --- |
-| [第100(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司不得以與公司名稱索引內名稱相同的名稱，或以令人反感的名稱註冊 |
-| [第100(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 令人以為與政府有關連的名稱，需要處長批准 |
-| [第102條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 有限公司的名稱必須以「Limited」或「有限公司」結尾 |
-| [第107(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司可藉特別決議更改名稱 |
-| [第107(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須在特別決議通過日期後的15日內送交通知 |
-| [第107(4)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 更改由公司更改名稱證明書的日期起生效 |
-| [第107(5)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 更改不影響公司的權利或義務 |
-| [第107(6)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司及每名責任人的罰款 |
-| [第108(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 處長可指示公司更改與另一名稱相同或太過相似的名稱 |
-| [第110(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 如公司不遵從，處長可把名稱更改為註冊編號 |
-| [第564(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 特別決議需要最少75%的多數票 |
-| [第622(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 更改名稱的特別決議，不屬公司必須送交登記的決議 |
-
-#### 表格樣本：表格NNC2
-
-Sample: NNC2_Specimen-c.pdf
-
-| 表格NNC2的欄目 | 填寫內容 |
-| --- | --- |
-| 商業登記號碼 Business Registration Number | 商業登記號碼的首8位數字 |
-| 1 現有公司名稱 Existing Company Name | 現時的英文名稱及中文名稱 |
-| 2 通過更改公司名稱的特別決議的日期 Date of Special Resolution | 股東通過特別決議的日期（日、月、年） |
-| 3 擬採用的公司名稱 Intended Company Name | 新的英文名稱、新的中文名稱，或兩者 |
-| 簽署、姓名、日期 Signed, Name, Date | 一名董事或公司秘書的簽署及姓名，並刪去不適用的職銜 |
-| 提交人資料 Presentor's Reference | 送交表格的人的姓名、地址及電話號碼 |
+Cap. 622: 第100(1)條, 第100(2)條, 第102條, 第107(1)條, 第107(2)條, 第107(4)條, 第107(5)條, 第107(6)條, 第108(1)條, 第110(2)條, 第564(1)條, 第622(1)條

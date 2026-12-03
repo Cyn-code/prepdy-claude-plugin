@@ -45,35 +45,7 @@ Example: if the registers move on 1 June, send Form NR2 on or before 16 June.
 
 #### LAW
 
-Companies Ordinance (Cap. 622):
-
-| Section | What it says |
-| --- | --- |
-| [s.628(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The register of members must be at the registered office or at a prescribed place |
-| [s.628(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must send a notice not later than 15 days after the register is first kept at a place |
-| [s.628(3)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must send a notice not later than 15 days after the place changes, but this does not apply when only the registered office address changes |
-| [s.628(5)](https://www.elegislation.gov.hk/hk/cap622!en) | The fine for the company and for each responsible person |
-| [s.641(5)](https://www.elegislation.gov.hk/hk/cap622!en) | Register of directors: a notice not later than 15 days after the place changes |
-| [s.648(5)](https://www.elegislation.gov.hk/hk/cap622!en) | Register of company secretaries: a notice not later than 15 days after the place changes |
-| [s.653N(2)](https://www.elegislation.gov.hk/hk/cap622!en) | Significant controllers register: a notice not later than 15 days after the place changes |
-| [s.619(3)](https://www.elegislation.gov.hk/hk/cap622!en) | Records of resolutions and meetings: a notice not later than 15 days after the place changes |
-
-Company Records (Inspection and Provision of Copies) Regulation (Cap. 622I): a prescribed place is a place in Hong Kong.
-
-#### FORM SAMPLE: Form NR2
-
-Sample: NR2_sample.pdf
-
-| Box on Form NR2 | What to write |
-| --- | --- |
-| Business Registration Number | The first 8 digits of the business registration number |
-| 1 Company Name | The name exactly as on the Certificate of Incorporation or the Certificate of Change of Name |
-| 2A Registers / Company Records | Put a tick for each register or record that moves |
-| 2B Location (Other than Registered Office) | Tick this box if the new place is not the registered office (write the full address in Hong Kong) |
-| 2B Changed to be Kept at Registered Office | Tick this box if the registers move to the registered office (do not write an address) |
-| Effective Date | The date when the registers move (day, month, year) |
-| Number of Continuation Sheet(s) | Write 0 if there is no continuation sheet (use a continuation sheet if the registers are at more than one place) |
-| Signed, Name, Date | The signature and name of a director or the company secretary, with the titles that do not apply deleted |
+Cap. 622: s.628(1), s.628(2), s.628(3), s.628(5), s.641(5), s.648(5), s.653N(2), s.619(3)
 
 ### 中文（繁體）
 
@@ -113,32 +85,4 @@ Sample: NR2_sample.pdf
 
 #### 法例
 
-《公司條例》(第622章)：
-
-| 條文 | 內容 |
-| --- | --- |
-| [第628(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 股東登記冊必須備存於註冊辦事處或訂明的地點 |
-| [第628(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須在登記冊首次備存於某地點後的15日內送交通知 |
-| [第628(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須在地點更改後的15日內送交通知，但如只是註冊辦事處地址更改，此項不適用 |
-| [第628(5)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司及每名責任人的罰款 |
-| [第641(5)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 董事登記冊：在地點更改後的15日內送交通知 |
-| [第648(5)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司秘書登記冊：在地點更改後的15日內送交通知 |
-| [第653N(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 重要控制人登記冊：在地點更改後的15日內送交通知 |
-| [第619(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 決議及會議的紀錄：在地點更改後的15日內送交通知 |
-
-《公司紀錄(查閱及提供文本)規例》(第622I章)：訂明的地點是指在香港的地點。
-
-#### 表格樣本：表格NR2
-
-Sample: NR2_sample.pdf
-
-| 表格NR2的欄目 | 填寫內容 |
-| --- | --- |
-| 商業登記號碼 Business Registration Number | 商業登記號碼的首8位數字 |
-| 1 公司名稱 Company Name | 與公司註冊證明書或公司更改名稱證明書上的名稱完全相同 |
-| 2A 登記冊／公司紀錄 Registers / Company Records | 在每一項搬遷的登記冊或紀錄加上剔號 |
-| 2B 備存地點(註冊辦事處以外) Location (Other than Registered Office) | 如新地點不是註冊辦事處，在此方格加上剔號（填寫在香港的完整地址） |
-| 2B 轉為備存於註冊辦事處 Changed to be Kept at Registered Office | 如登記冊搬到註冊辦事處，在此方格加上剔號（不要填寫地址） |
-| 生效日期 Effective Date | 登記冊搬遷的日期（日、月、年） |
-| 續頁數目 Number of Continuation Sheet(s) | 如沒有續頁，填寫0（如登記冊備存於多於一個地點，使用續頁） |
-| 簽署、姓名、日期 Signed, Name, Date | 一名董事或公司秘書的簽署及姓名，並刪去不適用的職銜 |
+Cap. 622: 第628(1)條, 第628(2)條, 第628(3)條, 第628(5)條, 第641(5)條, 第648(5)條, 第653N(2)條, 第619(3)條

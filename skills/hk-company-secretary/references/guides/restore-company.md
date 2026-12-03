@@ -43,23 +43,7 @@ Example: if the company was dissolved on 1 June 2020, the application must reach
 
 #### LAW
 
-Companies Ordinance (Cap. 622):
-
-| Section | What it says |
-| --- | --- |
-| [s.752(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The property of a dissolved company goes to the Government |
-| [s.756](https://www.elegislation.gov.hk/hk/cap622!en) | The liability of each director and member continues after the dissolution |
-| [s.758](https://www.elegislation.gov.hk/hk/cap622!en) | A former director must keep the books and papers of the dissolved company |
-| [s.760(2)](https://www.elegislation.gov.hk/hk/cap622!en) | A person who was a director or a member can apply to the Registrar to restore a company that was struck off |
-| [s.760(3)](https://www.elegislation.gov.hk/hk/cap622!en) | The application must be made not later than 20 years after the dissolution |
-| [s.761(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The conditions for the Registrar to grant the application |
-| [s.762(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The company is restored on the date when the Registrar tells the applicant |
-| [s.763(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The Registrar can restore a company that was deregistered by a mistake of the Registrar |
-| [s.764](https://www.elegislation.gov.hk/hk/cap622!en) | After restoration by the Registrar, the company is taken to have continued in existence |
-| [s.765](https://www.elegislation.gov.hk/hk/cap622!en) | An application to the Court for restoration |
-| [s.766(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The time limit of 20 years for the application to the Court |
-| [s.770](https://www.elegislation.gov.hk/hk/cap622!en) | A restored company must change a name that it can no longer use |
-| [s.773](https://www.elegislation.gov.hk/hk/cap622!en) | The effect of restoration on property that went to the Government |
+Cap. 622: s.752(1), s.756, s.758, s.760(2), s.760(3), s.761(2), s.762(2), s.763(1), s.764, s.765, s.766(1), s.770, s.773
 
 ### 中文（繁體）
 
@@ -99,20 +83,4 @@ Companies Ordinance (Cap. 622):
 
 #### 法例
 
-《公司條例》(第622章)：
-
-| 條文 | 內容 |
-| --- | --- |
-| [第752(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 已解散公司的財產歸屬政府 |
-| [第756條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 每名董事及股東的法律責任在公司解散後仍然持續 |
-| [第758條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 前董事必須保存已解散公司的簿冊及文據 |
-| [第760(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 曾任董事或股東的人可向處長申請恢復被剔除名稱的公司的註冊 |
-| [第760(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 申請必須在解散後的20年內提出 |
-| [第761(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 處長批准申請的條件 |
-| [第762(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司在處長通知申請人當日恢復註冊 |
-| [第763(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 處長可恢復因處長的錯誤而撤銷註冊的公司的註冊 |
-| [第764條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 由處長恢復註冊後，公司視為一直存在 |
-| [第765條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 向法院申請恢復註冊 |
-| [第766(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 向法院提出申請的20年時限 |
-| [第770條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 恢復註冊的公司必須更改不能再使用的名稱 |
-| [第773條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 恢復註冊對已歸屬政府的財產的效力 |
+Cap. 622: 第752(1)條, 第756條, 第758條, 第760(2)條, 第760(3)條, 第761(2)條, 第762(2)條, 第763(1)條, 第764條, 第765條, 第766(1)條, 第770條, 第773條

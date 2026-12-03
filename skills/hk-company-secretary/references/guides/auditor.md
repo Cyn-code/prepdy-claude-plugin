@@ -53,56 +53,7 @@ Example: if the company gets the notice of resignation on 1 June, send Form NA2 
 
 #### LAW
 
-Companies Ordinance (Cap. 622):
-
-| Section | What it says |
-| --- | --- |
-| [s.393(1)](https://www.elegislation.gov.hk/hk/cap622!en) | Only a practice unit can be the auditor |
-| [s.393(2)](https://www.elegislation.gov.hk/hk/cap622!en) | An officer or an employee of the company cannot be the auditor |
-| [s.394(1)](https://www.elegislation.gov.hk/hk/cap622!en) | An auditor must be appointed for each financial year |
-| [s.395(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The directors can appoint the first auditor before the first annual general meeting |
-| [s.396(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The members appoint the auditor at the annual general meeting for the previous financial year |
-| [s.397(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The directors can appoint an auditor to fill a casual vacancy |
-| [s.397(2)](https://www.elegislation.gov.hk/hk/cap622!en) | If the directors do not fill the vacancy in one month, the members can appoint an auditor |
-| [s.400(1)](https://www.elegislation.gov.hk/hk/cap622!en) | Special notice is necessary to appoint a new auditor in place of the old one |
-| [s.403(1)](https://www.elegislation.gov.hk/hk/cap622!en) | In a company without an annual general meeting, the auditor in office is deemed to be reappointed |
-| [s.404(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The members set the fee of an auditor that they appoint, or decide how it is set |
-| [s.404(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The directors can set the fee of an auditor that they appoint |
-| [s.417(1)](https://www.elegislation.gov.hk/hk/cap622!en) | An auditor resigns by a notice in writing with the statement of circumstances |
-| [s.417(3)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must send a notification in the 15 days that start on the date when it gets the notice |
-| [s.417(4)](https://www.elegislation.gov.hk/hk/cap622!en) | The penalty when the notification is late |
-| [s.419(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The members can remove an auditor by an ordinary resolution at a general meeting |
-| [s.419(2)](https://www.elegislation.gov.hk/hk/cap622!en) | Special notice is necessary for that resolution |
-| [s.419(4)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must send a notice in the 15 days that start on the date when the resolution passes |
-| [s.419(5)](https://www.elegislation.gov.hk/hk/cap622!en) | The fine when the notice is late |
-| [s.424](https://www.elegislation.gov.hk/hk/cap622!en) | An auditor who resigns must give a statement of circumstances |
-| [s.548(6)](https://www.elegislation.gov.hk/hk/cap622!en) | A written resolution cannot remove an auditor before the end of the term of office |
-| [s.578(1)](https://www.elegislation.gov.hk/hk/cap622!en) | Special notice must reach the company at least 28 days before the meeting |
-
-#### FORM SAMPLE 1: Form NA1
-
-Sample: NA1_sample.pdf
-
-| Box on Form NA1 | What to write |
-| --- | --- |
-| Business Registration Number | The first 8 digits of the business registration number |
-| 1 Company Name | The name exactly as on the Certificate of Incorporation or the Certificate of Change of Name |
-| 2 Particulars of Auditor being Removed | The name and the address of the auditor |
-| 3 Date of Resolution Removing the above Auditor | The date of the general meeting that passes the resolution |
-| 4 Date of Removal | The date when the removal starts |
-| Signed, Name, Date | The signature and name of a director or the company secretary |
-
-#### FORM SAMPLE 2: Form NA2
-
-Sample: NA2_sample.pdf
-
-| Box on Form NA2 | What to write |
-| --- | --- |
-| Business Registration Number | The first 8 digits of the business registration number |
-| 1 Company Name | The name exactly as on the Certificate of Incorporation or the Certificate of Change of Name |
-| 2A Date of Receipt of Notice of Resignation | The date when the company gets the notice of resignation |
-| 2B Particulars of Resigning Auditor | The name and the address of the auditor, and the effective date of the resignation |
-| Signed, Name, Date | The signature and name of a director or the company secretary |
+Cap. 622: s.393(1), s.393(2), s.394(1), s.395(2), s.396(1), s.397(1), s.397(2), s.400(1), s.403(1), s.404(1), s.404(2), s.417(1), s.417(3), s.417(4), s.419(1), s.419(2), s.419(4), s.419(5), s.424, s.548(6), s.578(1)
 
 ### 中文（繁體）
 
@@ -150,53 +101,4 @@ Sample: NA2_sample.pdf
 
 #### 法例
 
-《公司條例》(第622章)：
-
-| 條文 | 內容 |
-| --- | --- |
-| [第393(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 只有執業單位可擔任核數師 |
-| [第393(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司的高級人員或僱員不能擔任核數師 |
-| [第394(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 每個財政年度必須委任核數師 |
-| [第395(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 董事可在首次股東周年大會前委任首任核數師 |
-| [第396(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 股東在就上一財政年度舉行的股東周年大會上委任核數師 |
-| [第397(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 董事可委任核數師填補期中空缺 |
-| [第397(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 如董事沒有在一個月內填補空缺，股東可委任核數師 |
-| [第400(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 委任新核數師取代舊核數師，需要特別通知 |
-| [第403(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 在不舉行股東周年大會的公司，在任的核數師當作再度獲委任 |
-| [第404(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 股東委任的核數師，由股東訂定其酬金，或決定訂定的方式 |
-| [第404(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 董事可訂定由他們委任的核數師的酬金 |
-| [第417(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 核數師藉書面通知連同情況陳述辭職 |
-| [第417(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須在收到通知當日起計的15日內送交通知書 |
-| [第417(4)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 通知書逾期的罰則 |
-| [第419(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 股東可藉在股東大會上通過的普通決議將核數師免任 |
-| [第419(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 該決議需要特別通知 |
-| [第419(4)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須在決議通過當日起計的15日內送交通知 |
-| [第419(5)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 通知逾期的罰款 |
-| [第424條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 辭職的核數師必須提供情況陳述 |
-| [第548(6)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 書面決議不能在任期屆滿前將核數師免任 |
-| [第578(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 特別通知必須在大會前最少28日送達公司 |
-
-#### 表格樣本1：表格NA1
-
-Sample: NA1_sample.pdf
-
-| 表格NA1的欄目 | 填寫內容 |
-| --- | --- |
-| 商業登記號碼 Business Registration Number | 商業登記號碼的首8位數字 |
-| 1 公司名稱 Company Name | 與公司註冊證明書或公司更改名稱證明書上的名稱完全相同 |
-| 2 被免任核數師的資料 Particulars of Auditor being Removed | 核數師的名稱及地址 |
-| 3 免任上述核數師的決議日期 Date of Resolution Removing the above Auditor | 通過決議的股東大會的日期 |
-| 4 免任日期 Date of Removal | 免任開始的日期 |
-| 簽署、姓名、日期 Signed, Name, Date | 一名董事或公司秘書的簽署及姓名 |
-
-#### 表格樣本2：表格NA2
-
-Sample: NA2_sample.pdf
-
-| 表格NA2的欄目 | 填寫內容 |
-| --- | --- |
-| 商業登記號碼 Business Registration Number | 商業登記號碼的首8位數字 |
-| 1 公司名稱 Company Name | 與公司註冊證明書或公司更改名稱證明書上的名稱完全相同 |
-| 2A 公司收到核數師辭職通知的日期 Date of Receipt of Notice of Resignation | 公司收到辭職通知的日期 |
-| 2B 辭任核數師的資料 Particulars of Resigning Auditor | 核數師的名稱及地址，以及辭任的生效日期 |
-| 簽署、姓名、日期 Signed, Name, Date | 一名董事或公司秘書的簽署及姓名 |
+Cap. 622: 第393(1)條, 第393(2)條, 第394(1)條, 第395(2)條, 第396(1)條, 第397(1)條, 第397(2)條, 第400(1)條, 第403(1)條, 第404(1)條, 第404(2)條, 第417(1)條, 第417(3)條, 第417(4)條, 第419(1)條, 第419(2)條, 第419(4)條, 第419(5)條, 第424條, 第548(6)條, 第578(1)條

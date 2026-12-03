@@ -53,54 +53,7 @@ Example: if the company signs a mortgage on 1 June, Form NM1 and the certified c
 
 #### LAW
 
-Companies Ordinance (Cap. 622):
-
-| Section | What it says |
-| --- | --- |
-| [s.334(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The types of charge that must be registered |
-| [s.335(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must send the details of the charge and a certified copy of the document |
-| [s.335(3)](https://www.elegislation.gov.hk/hk/cap622!en) | A person who has an interest in the charge can also send them |
-| [s.335(5)](https://www.elegislation.gov.hk/hk/cap622!en) | The time is one month after the date when the charge is created |
-| [s.337(3)](https://www.elegislation.gov.hk/hk/cap622!en) | The fine for the company and for each responsible person |
-| [s.337(4)](https://www.elegislation.gov.hk/hk/cap622!en) | A charge that is not registered is void against a liquidator and the creditors |
-| [s.337(6)](https://www.elegislation.gov.hk/hk/cap622!en) | The money that the charge secures becomes payable immediately |
-| [s.345(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The company or the lender can tell the Registrar about a payment or a release |
-| [s.345(3)](https://www.elegislation.gov.hk/hk/cap622!en) | The notification must be in the specified form, with the fee and a certified copy of the release |
-| [s.346(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The Court can give more time for the registration |
-| [s.351(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must keep a copy of each document that creates a charge |
-| [s.352(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must keep a register of charges |
-| [s.352(3)](https://www.elegislation.gov.hk/hk/cap622!en) | The fine when the company does not keep the register |
-
-#### FORM SAMPLE 1: Form NM1
-
-Sample: NM1_Specimen-e.pdf
-
-| Box on Form NM1 | What to write |
-| --- | --- |
-| Business Registration Number | The first 8 digits of the business registration number |
-| 1 Company Name | The name exactly as on the Certificate of Incorporation or the Certificate of Change of Name |
-| 2 Instrument Creating or Evidencing the Charge | The name of the document, for example "Mortgage" or "Debenture", and the date when the charge is created |
-| 3 Particulars of Mortgagee or Chargee | The name and the address of the lender |
-| 4 Date of Acquisition of Property | Fill in only when the company buys property that already has a charge |
-| 5 Commission, Allowance or Discount | Fill in only for debentures |
-| Signed, Name, Date | The signature and name of a director, the company secretary, or an authorised person of the lender, with the words that do not apply deleted |
-| Presentor's Reference | The name, address and telephone number of the person who sends the form |
-
-#### FORM SAMPLE 2: Form NM2
-
-Sample: NM2_sample.pdf
-
-| Box on Form NM2 | What to write |
-| --- | --- |
-| Business Registration Number | The first 8 digits of the business registration number |
-| 1 Company Name | The name exactly as on the Certificate of Incorporation or the Certificate of Change of Name |
-| 2 Particulars of Mortgagee or Chargee | The name of the lender |
-| 3A Description of the Instrument Creating the Charge | The name of the document that created the charge |
-| 3B Date of Creation of the Charge | The date of that document |
-| 3C Description of the Instrument Evidencing the Discharge | The name of the document that shows the payment or the release |
-| 3D Date of Discharge of the Charge | The date of the payment or the release |
-| 3E Type of Discharge | Put a tick in the one box that is true: paid in whole, paid in part, released in whole, released in part |
-| Signed, Name, Date | The signature and name of the person who signs for the company or the lender |
+Cap. 622: s.334(1), s.335(1), s.335(3), s.335(5), s.337(3), s.337(4), s.337(6), s.345(2), s.345(3), s.346(1), s.351(1), s.352(1), s.352(3)
 
 ### 中文（繁體）
 
@@ -148,51 +101,4 @@ Sample: NM2_sample.pdf
 
 #### 法例
 
-《公司條例》(第622章)：
-
-| 條文 | 內容 |
-| --- | --- |
-| [第334(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 必須登記的押記類別 |
-| [第335(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須送交押記的詳情及文書的核證副本 |
-| [第335(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 在押記中有利害關係的人亦可送交 |
-| [第335(5)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 時限是押記設立日期後的一個月 |
-| [第337(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司及每名責任人的罰款 |
-| [第337(4)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 沒有登記的押記，相對於清盤人及債權人而言屬無效 |
-| [第337(6)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 貸款人有權要求立即償還該押記所保證的款項 |
-| [第345(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司或貸款人可把還款或解除一事通知處長 |
-| [第345(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 通知書必須符合指明格式，並附有費用及解除文書的核證副本 |
-| [第346(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 法院可延長登記的期限 |
-| [第351(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須備存每份設立押記的文書的文本 |
-| [第352(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須備存押記登記冊 |
-| [第352(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司不備存登記冊的罰款 |
-
-#### 表格樣本1：表格NM1
-
-Sample: NM1_Specimen-c.pdf
-
-| 表格NM1的欄目 | 填寫內容 |
-| --- | --- |
-| 商業登記號碼 Business Registration Number | 商業登記號碼的首8位數字 |
-| 1 公司名稱 Company Name | 與公司註冊證明書或公司更改名稱證明書上的名稱完全相同 |
-| 2 設立該項押記或證明該項押記的設立的文書 Instrument Creating or Evidencing the Charge | 文書的名稱，例如「按揭」或「債權證」，以及押記設立的日期 |
-| 3 承按人或承押記人資料 Particulars of Mortgagee or Chargee | 貸款人的名稱及地址 |
-| 4 獲取財產的日期 Date of Acquisition of Property | 只在公司購入已有押記的財產時填寫 |
-| 5 佣金、津貼或折扣 Commission, Allowance or Discount | 只適用於債權證 |
-| 簽署、姓名、日期 Signed, Name, Date | 一名董事、公司秘書或貸款人的獲授權代表的簽署及姓名，並刪去不適用的字眼 |
-| 提交人資料 Presentor's Reference | 送交表格的人的姓名、地址及電話號碼 |
-
-#### 表格樣本2：表格NM2
-
-Sample: NM2_sample.pdf
-
-| 表格NM2的欄目 | 填寫內容 |
-| --- | --- |
-| 商業登記號碼 Business Registration Number | 商業登記號碼的首8位數字 |
-| 1 公司名稱 Company Name | 與公司註冊證明書或公司更改名稱證明書上的名稱完全相同 |
-| 2 承按人或承押記人資料 Particulars of Mortgagee or Chargee | 貸款人的名稱 |
-| 3A 設立該項押記的文書描述 Description of the Instrument Creating the Charge | 設立押記的文書的名稱 |
-| 3B 設立押記的日期 Date of Creation of the Charge | 該文書的日期 |
-| 3C 解除押記的文書描述 Description of the Instrument Evidencing the Discharge | 顯示還款或解除的文書的名稱 |
-| 3D 解除押記的日期 Date of Discharge of the Charge | 還款或解除的日期 |
-| 3E 解除押記類別 Type of Discharge | 在符合實情的一個方格加上剔號：全部償付、部分償付、全部解除、部分解除 |
-| 簽署、姓名、日期 Signed, Name, Date | 代表公司或貸款人簽署的人的簽署及姓名 |
+Cap. 622: 第334(1)條, 第335(1)條, 第335(3)條, 第335(5)條, 第337(3)條, 第337(4)條, 第337(6)條, 第345(2)條, 第345(3)條, 第346(1)條, 第351(1)條, 第352(1)條, 第352(3)條

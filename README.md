@@ -9,10 +9,10 @@ It helps directors, founders and company secretaries of Hong Kong private compan
 One skill, `hk-company-secretary`, with reference files taken from Prepdy's reviewed knowledge base:
 
 - 52 step-by-step guides, grouped by stage of a company's life
-- 85 Companies Registry and Inland Revenue forms, with what to write in each box
+- 85 Companies Registry and Inland Revenue forms, with download links and the guides that use them
 - Government fees and statutory deadlines, each with its last verified date
 - Frequently asked questions, key topics and a glossary
-- 319 sections of the Companies Ordinance (Cap. 622) in English and Chinese
+- The Companies Ordinance (Cap. 622) sections behind each guide
 
 ## What it does and does not do
 
@@ -20,7 +20,7 @@ The plugin contains text files only. It runs no code, has no hooks or MCP server
 
 ## Install
 
-- **Claude app:** add it from the plugin directory, or upload `prepdy-hk-company-secretary-skill.zip` under Settings > Capabilities > Skills.
+- **Claude app:** add it from the plugin directory.
 - **Claude Code:** `/plugin marketplace add Cyn-code/prepdy-claude-plugin`, then `/plugin install prepdy-hk-company-secretary@prepdy`.
 
 ## Contact

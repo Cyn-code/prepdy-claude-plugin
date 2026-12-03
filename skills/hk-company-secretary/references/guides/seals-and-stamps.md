@@ -80,36 +80,7 @@ Example: if the directors approve a mortgage on 1 June, the seal is put on the m
 
 #### LAW
 
-Companies Ordinance (Cap. 622):
-
-| Section | What it says |
-| --- | --- |
-| [s.124(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A company may have a common seal, which is a choice and not a duty |
-| [s.124(2)](https://www.elegislation.gov.hk/hk/cap622!en) | A common seal must be a metal seal with the company name on it in clear letters |
-| [s.124(3)](https://www.elegislation.gov.hk/hk/cap622!en) | The fine for the company and for each responsible person |
-| [s.124(4)](https://www.elegislation.gov.hk/hk/cap622!en) | The fine for a person who uses a seal that does not obey the rule |
-| [s.125(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A company with a common seal can have an official seal for use outside Hong Kong |
-| [s.125(2)](https://www.elegislation.gov.hk/hk/cap622!en) | That seal is a copy of the common seal with the name of each place where it is used |
-| [s.126(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A company with a common seal can have an official seal for share certificates and other securities |
-| [s.126(2)](https://www.elegislation.gov.hk/hk/cap622!en) | That seal is a copy of the common seal with the word "securities" or "證券" |
-| [s.127(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A company can execute a document with its common seal |
-| [s.127(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The seal must be put on the document as the articles say |
-| [s.127(3)](https://www.elegislation.gov.hk/hk/cap622!en) | A company can execute a document without a seal: the sole director signs, or 2 directors, or one director and the company secretary |
-| [s.127(5)](https://www.elegislation.gov.hk/hk/cap622!en) | A document signed in this way, which says that the company executes it, is the same as a document with the seal |
-| [s.128(1)](https://www.elegislation.gov.hk/hk/cap622!en) | How a company executes a deed, for which a seal is not necessary |
-| [s.121(3)](https://www.elegislation.gov.hk/hk/cap622!en) | A person who acts with the authority of the company can sign a written contract for the company |
-
-Model Articles for Private Companies Limited by Shares (Cap. 622H, Schedule 2). These rules apply if the articles of the company use the model articles:
-
-| Model article | What it says |
-| --- | --- |
-| [model article 81(1)](https://www.elegislation.gov.hk/hk/cap622H!en) | A common seal can be used only with the authority of the directors |
-| [model article 81(2)](https://www.elegislation.gov.hk/hk/cap622H!en) | A common seal must be a metal seal with the company name on it |
-| [model article 81(4)](https://www.elegislation.gov.hk/hk/cap622H!en) | A document with the common seal must also be signed by at least one director and one authorised person, unless the directors decide a different rule |
-| [model article 81(5)](https://www.elegislation.gov.hk/hk/cap622H!en) | An authorised person is a director, the company secretary, or a person that the directors name |
-| [model article 60(2)](https://www.elegislation.gov.hk/hk/cap622H!en) | A share certificate has the common seal, or is executed in a different way that the Ordinance allows |
-
-The signature stamp and the round stamp are not in the Companies Ordinance, because they are business practice in Hong Kong.
+Cap. 622: s.124(1), s.124(2), s.124(3), s.124(4), s.125(1), s.125(2), s.126(1), s.126(2), s.127(1), s.127(2), s.127(3), s.127(5), s.128(1), s.121(3), Model article, model article 81(1), model article 81(2), model article 81(4), model article 81(5), model article 60(2)
 
 ### 中文（繁體）
 
@@ -185,33 +156,4 @@ The signature stamp and the round stamp are not in the Companies Ordinance, beca
 
 #### 法例
 
-《公司條例》(第622章)：
-
-| 條文 | 內容 |
-| --- | --- |
-| [第124(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司可備有法團印章，這是一項選擇而不是責任 |
-| [第124(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 法團印章必須是以清晰可閱的字樣刻有公司名稱的金屬印章 |
-| [第124(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司及每名責任人的罰款 |
-| [第124(4)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 使用不符合規定的印章的人的罰款 |
-| [第125(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 備有法團印章的公司，可備有供在香港以外使用的正式印章 |
-| [第125(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 該印章是法團印章的複製本，並刻有每個使用地方的名稱 |
-| [第126(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 備有法團印章的公司，可備有供股份證明書及其他證券使用的正式印章 |
-| [第126(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 該印章是法團印章的複製本，並刻有「securities」或「證券」字樣 |
-| [第127(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司可藉蓋上法團印章簽立文件 |
-| [第127(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 印章必須按章程細則的規定蓋在文件上 |
-| [第127(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司可不蓋印章而簽立文件：由唯一董事簽署，或由2名董事簽署，或由一名董事及公司秘書簽署 |
-| [第127(5)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 以此方式簽署並述明由公司簽立的文件，具有猶如已蓋上印章的效力 |
-| [第128(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司簽立契據的方法，無須蓋上印章 |
-| [第121(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 獲公司授權行事的人，可代公司簽署書面合約 |
-
-《私人股份有限公司的章程細則範本》(第622H章附表2)。如公司的章程細則採用章程細則範本，以下規則適用：
-
-| 章程細則範本 | 內容 |
-| --- | --- |
-| [章程細則範本第81(1)條](https://www.elegislation.gov.hk/hk/cap622H!zh-Hant-HK) | 法團印章只可在董事授權下使用 |
-| [章程細則範本第81(2)條](https://www.elegislation.gov.hk/hk/cap622H!zh-Hant-HK) | 法團印章必須是刻有公司名稱的金屬印章 |
-| [章程細則範本第81(4)條](https://www.elegislation.gov.hk/hk/cap622H!zh-Hant-HK) | 蓋有法團印章的文件，亦須由最少一名董事及一名獲授權的人簽署，但董事另有決定的除外 |
-| [章程細則範本第81(5)條](https://www.elegislation.gov.hk/hk/cap622H!zh-Hant-HK) | 獲授權的人是指董事、公司秘書，或董事指定的人 |
-| [章程細則範本第60(2)條](https://www.elegislation.gov.hk/hk/cap622H!zh-Hant-HK) | 股份證明書須蓋上法團印章，或以條例容許的其他方式簽立 |
-
-簽名章及圓章並非《公司條例》所訂，而是香港的商業慣例。
+Cap. 622: 第124(1)條, 第124(2)條, 第124(3)條, 第124(4)條, 第125(1)條, 第125(2)條, 第126(1)條, 第126(2)條, 第127(1)條, 第127(2)條, 第127(3)條, 第127(5)條, 第128(1)條, 第121(3)條, 章程細則範本, 章程細則範本第81(1)條, 章程細則範本第81(2)條, 章程細則範本第81(4)條, 章程細則範本第81(5)條, 章程細則範本第60(2)條

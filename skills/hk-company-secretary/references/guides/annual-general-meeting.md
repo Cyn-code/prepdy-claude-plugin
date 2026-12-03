@@ -50,32 +50,7 @@ Example: if the financial year ends on 31 December, hold the annual general meet
 
 #### LAW
 
-Companies Ordinance (Cap. 622):
-
-| Section | What it says |
-| --- | --- |
-| [s.610(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A private company must hold an annual general meeting not later than 9 months after the end of its accounting reference period |
-| [s.610(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The time limit when the first accounting reference period is longer than 12 months |
-| [s.611(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A dormant company does not need to hold an annual general meeting |
-| [s.612(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A meeting is not necessary if the members do all its business by a written resolution and get the documents first |
-| [s.612(2)](https://www.elegislation.gov.hk/hk/cap622!en) | A meeting is not necessary if the company has one member, or if all the members dispensed with it |
-| [s.613(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A company can dispense with annual general meetings by a resolution |
-| [s.613(3)](https://www.elegislation.gov.hk/hk/cap622!en) | All the members who can vote must pass that resolution |
-| [s.613(5)](https://www.elegislation.gov.hk/hk/cap622!en) | A member can still ask for a meeting, by notice at least 3 months before the end of the time limit |
-| [s.614(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The members can cancel the resolution by an ordinary resolution |
-| [s.571(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The notice of an annual general meeting must give at least 21 days |
-| [s.576(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The notice must say that the meeting is an annual general meeting |
-| [s.429(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The directors must put the financial statements and the reports before the annual general meeting |
-| [s.429(3)](https://www.elegislation.gov.hk/hk/cap622!en) | The fine for a director |
-| [s.430(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must send the documents to each member at least 21 days before the meeting |
-| [s.430(3)](https://www.elegislation.gov.hk/hk/cap622!en) | A company without an annual general meeting must send the documents to each member in the same time limit |
-| [s.622(2)](https://www.elegislation.gov.hk/hk/cap622!en) | A copy of the resolution to dispense must go to the Companies Registry not later than 15 days after it passes |
-
-Model Articles for Private Companies Limited by Shares (Cap. 622H, Schedule 2). These rules apply if the articles of the company use the model articles:
-
-| Model article | What it says |
-| --- | --- |
-| [model article 35(1)](https://www.elegislation.gov.hk/hk/cap622H!en) | An annual general meeting needs a notice of at least 21 days in writing |
+Cap. 622: s.610(1), s.610(2), s.611(1), s.612(1), s.612(2), s.613(1), s.613(3), s.613(5), s.614(1), s.571(1), s.576(1), s.429(1), s.429(3), s.430(1), s.430(3), s.622(2), Model article, model article 35(1)
 
 ### 中文（繁體）
 
@@ -121,29 +96,4 @@ Model Articles for Private Companies Limited by Shares (Cap. 622H, Schedule 2). 
 
 #### 法例
 
-《公司條例》(第622章)：
-
-| 條文 | 內容 |
-| --- | --- |
-| [第610(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 私人公司必須在會計參照期結束後的9個月內舉行股東周年大會 |
-| [第610(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 首個會計參照期超過12個月時的時限 |
-| [第611(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 不活動公司無須舉行股東周年大會 |
-| [第612(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 如股東藉書面決議處理大會的全部事項，並事先收到文件，則無須舉行大會 |
-| [第612(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 如公司只有一名股東，或全體股東已免除舉行，則無須舉行大會 |
-| [第613(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司可藉決議免除舉行股東周年大會 |
-| [第613(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 該決議必須由全體有權表決的股東通過 |
-| [第613(5)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 股東仍可在時限結束前最少3個月發出通知，要求舉行大會 |
-| [第614(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 股東可藉普通決議撤銷該決議 |
-| [第571(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 股東周年大會的通知期最少為21日 |
-| [第576(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 通知必須述明該大會是股東周年大會 |
-| [第429(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 董事必須把財務報表及報告提交股東周年大會省覽 |
-| [第429(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 董事的罰款 |
-| [第430(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須在大會前最少21日把文件送交每名股東 |
-| [第430(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 不舉行股東周年大會的公司，必須在相同的時限內把文件送交每名股東 |
-| [第622(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 免除舉行的決議的文本，必須在通過後的15日內送交公司註冊處 |
-
-《私人股份有限公司的章程細則範本》(第622H章附表2)。如公司的章程細則採用章程細則範本，以下規則適用：
-
-| 章程細則範本 | 內容 |
-| --- | --- |
-| [章程細則範本第35(1)條](https://www.elegislation.gov.hk/hk/cap622H!zh-Hant-HK) | 股東周年大會需要最少21日的書面通知 |
+Cap. 622: 第610(1)條, 第610(2)條, 第611(1)條, 第612(1)條, 第612(2)條, 第613(1)條, 第613(3)條, 第613(5)條, 第614(1)條, 第571(1)條, 第576(1)條, 第429(1)條, 第429(3)條, 第430(1)條, 第430(3)條, 第622(2)條, 章程細則範本, 章程細則範本第35(1)條

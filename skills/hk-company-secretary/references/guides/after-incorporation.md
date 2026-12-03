@@ -51,22 +51,7 @@ Example: if the date of incorporation is 1 June, complete the register of member
 
 #### LAW
 
-Companies Ordinance (Cap. 622):
-
-| Section | What it says |
-| --- | --- |
-| [s.74(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A consent of a director that is not in the incorporation form must be sent not later than 15 days after the date of incorporation |
-| [s.144(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must have the share certificates ready not later than 2 months after an allotment |
-| [s.627(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must keep a register of its members |
-| [s.641(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must keep a register of its directors |
-| [s.648(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must keep a register of company secretaries |
-| [s.653H(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must keep a significant controllers register |
-| [s.373(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must keep accounting records |
-| [s.395(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The directors can appoint the first auditor before the first annual general meeting |
-
-Business Registration Ordinance (Cap. 310): the business registration certificate must be shown at the place of business.
-
-Companies (Disclosure of Company Name and Liability Status) Regulation (Cap. 622B): where the company must show its name.
+Cap. 622: s.74(1), s.144(1), s.627(1), s.641(1), s.648(1), s.653H(1), s.373(1), s.395(2)
 
 ### 中文（繁體）
 
@@ -113,19 +98,4 @@ Companies (Disclosure of Company Name and Liability Status) Regulation (Cap. 622
 
 #### 法例
 
-《公司條例》(第622章)：
-
-| 條文 | 內容 |
-| --- | --- |
-| [第74(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 沒有載於法團成立表格的董事同意書，必須在成立為法團的日期後的15日內送交 |
-| [第144(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須在配發後的2個月內備妥股份證明書 |
-| [第627(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須備存股東登記冊 |
-| [第641(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須備存董事登記冊 |
-| [第648(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須備存公司秘書登記冊 |
-| [第653H(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須備存重要控制人登記冊 |
-| [第373(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須備存會計紀錄 |
-| [第395(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 董事可在首次股東周年大會前委任首任核數師 |
-
-《商業登記條例》(第310章)：商業登記證必須在營業地點展示。
-
-《公司(披露公司名稱及是否有限公司)規例》(第622B章)：公司必須展示其名稱的地點。
+Cap. 622: 第74(1)條, 第144(1)條, 第627(1)條, 第641(1)條, 第648(1)條, 第653H(1)條, 第373(1)條, 第395(2)條

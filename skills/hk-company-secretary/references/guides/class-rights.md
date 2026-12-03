@@ -44,32 +44,7 @@ Example: if the variation is made on 1 June with the consent of all the holders 
 
 #### LAW
 
-Companies Ordinance (Cap. 622):
-
-| Section | What it says |
-| --- | --- |
-| [s.180(1)](https://www.elegislation.gov.hk/hk/cap622!en) | Class rights can be varied only under the articles or, if the articles have no rule, with the consent of the class |
-| [s.180(3)](https://www.elegislation.gov.hk/hk/cap622!en) | The consent is a written consent of holders with at least 75% of the votes of the class, or a special resolution of the class |
-| [s.181(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must give written notice to each holder of the class not later than 14 days after the variation |
-| [s.181(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The fine for the company and for each responsible person |
-| [s.182(1)](https://www.elegislation.gov.hk/hk/cap622!en) | Holders with at least 10% of the votes of the class can apply to the Court to disallow the variation |
-| [s.182(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The application must be made not later than 28 days after the variation |
-| [s.184(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must send the form and a copy of the authorizing document not later than one month after the variation takes effect |
-| [s.184(3)](https://www.elegislation.gov.hk/hk/cap622!en) | The fine for the company and for each responsible person |
-| [s.87(3)](https://www.elegislation.gov.hk/hk/cap622!en) | A change of the articles must not be inconsistent with class rights, unless they are varied under section 180 |
-
-#### FORM SAMPLE: Form NSC15
-
-Sample: NSC15_sample.pdf
-
-| Box on Form NSC15 | What to write |
-| --- | --- |
-| Business Registration Number | The first 8 digits of the business registration number |
-| 1 Company Name | The name exactly as on the Certificate of Incorporation or the Certificate of Change of Name |
-| 2A Authorization of the Variation | A tick to show if the copy of the resolution or document is sent with this form or was sent before |
-| 2B Date on which the Variation Takes Effect | The date (day, month, year) |
-| Statement of Capital | For each class after the variation: the currency, the number of shares, the total amount, and the rights of each class |
-| Signed, Name, Date | The signature and name of a director or the company secretary, with the title that does not apply deleted |
+Cap. 622: s.180(1), s.180(3), s.181(1), s.181(2), s.182(1), s.182(2), s.184(1), s.184(3), s.87(3)
 
 ### 中文（繁體）
 
@@ -108,29 +83,4 @@ Sample: NSC15_sample.pdf
 
 #### 法例
 
-《公司條例》(第622章)：
-
-| 條文 | 內容 |
-| --- | --- |
-| [第180(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 類別權利只可按章程細則更改，如章程細則沒有規則，則須經該類別同意 |
-| [第180(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 同意是指持有該類別最少75%表決權的持有人的書面同意，或該類別的特別決議 |
-| [第181(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須在更改後的14日內向該類別的每名持有人發出書面通知 |
-| [第181(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司及每名責任人的罰款 |
-| [第182(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 持有該類別最少10%表決權的持有人可向法院申請不批准該項更改 |
-| [第182(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 申請必須在更改後的28日內提出 |
-| [第184(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須在更改生效後的一個月內送交表格及批准文件的文本 |
-| [第184(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司及每名責任人的罰款 |
-| [第87(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 修改章程細則不得與類別權利有抵觸，但類別權利根據第180條更改的除外 |
-
-#### 表格樣本：表格NSC15
-
-Sample: NSC15_sample.pdf
-
-| 表格NSC15的欄目 | 填寫內容 |
-| --- | --- |
-| 商業登記號碼 Business Registration Number | 商業登記號碼的首8位數字 |
-| 1 公司名稱 Company Name | 與公司註冊證明書或公司更改名稱證明書上的名稱完全相同 |
-| 2A 批准該項更改 Authorization of the Variation | 加上剔號，顯示決議或文件的文本是隨本表格送交還是先前已送交 |
-| 2B 更改的生效日期 Date on which the Variation Takes Effect | 日期（日、月、年） |
-| 股本說明 Statement of Capital | 更改後每一類別的貨幣、股份數目、總款額，以及每一類別的權利 |
-| 簽署、姓名、日期 Signed, Name, Date | 一名董事或公司秘書的簽署及姓名，並刪去不適用的職銜 |
+Cap. 622: 第180(1)條, 第180(3)條, 第181(1)條, 第181(2)條, 第182(1)條, 第182(2)條, 第184(1)條, 第184(3)條, 第87(3)條

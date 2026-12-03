@@ -46,44 +46,7 @@ Example: if the company resolves on 1 June to increase its members from 50 to 80
 
 #### LAW
 
-Companies Ordinance (Cap. 622):
-
-| Section | What it says |
-| --- | --- |
-| [s.9(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A company limited by guarantee has no share capital, and the liability of its members is limited to the amount that they guarantee in the articles |
-| [s.99(2)](https://www.elegislation.gov.hk/hk/cap622!en) | A right to share in the profits for a person who is not a member is void |
-| [s.103(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The Registrar can give a licence to leave out the word "Limited" |
-| [s.105(2)](https://www.elegislation.gov.hk/hk/cap622!en) | A company with that licence must not alter its articles without the approval of the Registrar |
-| [s.114(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A notice of an increase in the number of members must be sent not later than 15 days after it is resolved or takes place |
-| [s.453(2)](https://www.elegislation.gov.hk/hk/cap622!en) | A company limited by guarantee must have at least 2 directors |
-| [s.610(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The annual general meeting must be held not later than 9 months after the end of the accounting reference period |
-| [s.662(3)](https://www.elegislation.gov.hk/hk/cap622!en) | A company limited by guarantee must send an annual return for each financial year not later than 42 days after the return date |
-| [s.662(4)](https://www.elegislation.gov.hk/hk/cap622!en) | The return date is 9 months after the end of the accounting reference period |
-
-#### FORM SAMPLE 1: Form NNC1G
-
-Sample: NNC1G_Specimen-e.pdf
-
-| Box on Form NNC1G | What to write |
-| --- | --- |
-| Proposed Company Name | The English name, the Chinese name, or the two |
-| Type of Company, Nature of Proposed Business | A tick for a company limited by guarantee, and the code and description of the business |
-| Proposed Address of the Registered Office | The full address in Hong Kong |
-| Number of members and founder members | The number of members that the company registers, and the name and address of each founder member |
-| First Company Secretary, First Directors | The details of the company secretary and of each director, with the consent of each director |
-| Statement of Founder Member | The founder member who signs the form certifies the statements |
-
-#### FORM SAMPLE 2: Form NMEM1
-
-Sample: NMEM1_sample.pdf
-
-| Box on Form NMEM1 | What to write |
-| --- | --- |
-| Business Registration Number | The first 8 digits of the business registration number |
-| 1 Company Name | The name exactly as on the Certificate of Incorporation or the Certificate of Change of Name |
-| 2 Details of Increase in Number of Members | The registered number of members before the increase, and the new number |
-| 3 Date | The date when the company resolves the increase, or when it takes place |
-| Signed, Name, Date | The signature and name of a director or the company secretary, with the title that does not apply deleted |
+Cap. 622: s.9(1), s.99(2), s.103(1), s.105(2), s.114(1), s.453(2), s.610(1), s.662(3), s.662(4)
 
 ### 中文（繁體）
 
@@ -125,41 +88,4 @@ Sample: NMEM1_sample.pdf
 
 #### 法例
 
-《公司條例》(第622章)：
-
-| 條文 | 內容 |
-| --- | --- |
-| [第9(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 擔保有限公司沒有股本，而其股東的法律責任以他們在章程細則中擔保的款額為限 |
-| [第99(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 給予非股東的人分享利潤的權利屬無效 |
-| [第103(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 處長可發出特許證，准許略去「有限公司」一詞 |
-| [第105(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 持有該特許證的公司未經處長批准，不得修改其章程細則 |
-| [第114(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 增加股東人數的通知必須在議決增加或人數增加後的15日內送交 |
-| [第453(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 擔保有限公司必須有最少2名董事 |
-| [第610(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 股東周年大會必須在會計參照期結束後的9個月內舉行 |
-| [第662(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 擔保有限公司必須就每個財政年度，在申報表日期後的42日內送交周年申報表 |
-| [第662(4)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 申報表日期是會計參照期結束後的9個月 |
-
-#### 表格樣本1：表格NNC1G
-
-Sample: NNC1G_Specimen-c.pdf
-
-| 表格NNC1G的欄目 | 填寫內容 |
-| --- | --- |
-| 建議採用的公司名稱 Proposed Company Name | 英文名稱、中文名稱，或兩者 |
-| 公司類別、擬經營的業務性質 Type of Company, Nature of Proposed Business | 在擔保有限公司加上剔號，並填寫業務的代碼及描述 |
-| 擬登記的註冊辦事處地址 Proposed Address of the Registered Office | 香港的完整地址 |
-| 股東人數及創辦股東 | 公司登記的股東人數，以及每名創辦股東的姓名或名稱及地址 |
-| 首任公司秘書、首任董事 First Company Secretary, First Directors | 公司秘書及每名董事的詳情，連同每名董事的同意 |
-| 創辦股東的陳述 Statement of Founder Member | 簽署表格的創辦股東核證各項陳述 |
-
-#### 表格樣本2：表格NMEM1
-
-Sample: NMEM1_sample.pdf
-
-| 表格NMEM1的欄目 | 填寫內容 |
-| --- | --- |
-| 商業登記號碼 Business Registration Number | 商業登記號碼的首8位數字 |
-| 1 公司名稱 Company Name | 與公司註冊證明書或公司更改名稱證明書上的名稱完全相同 |
-| 2 成員人數增加的詳情 Details of Increase in Number of Members | 增加前已登記的股東人數，以及新的人數 |
-| 3 日期 Date | 公司議決增加人數的日期，或人數實際增加的日期 |
-| 簽署、姓名、日期 Signed, Name, Date | 一名董事或公司秘書的簽署及姓名，並刪去不適用的職銜 |
+Cap. 622: 第9(1)條, 第99(2)條, 第103(1)條, 第105(2)條, 第114(1)條, 第453(2)條, 第610(1)條, 第662(3)條, 第662(4)條

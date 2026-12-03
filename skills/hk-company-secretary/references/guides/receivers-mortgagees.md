@@ -48,29 +48,7 @@ Example: if a bank appoints a receiver under its charge on 1 June, the bank send
 
 #### LAW
 
-Companies Ordinance (Cap. 622):
-
-| Section | What it says |
-| --- | --- |
-| [s.348(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A person who gets an order for a receiver or manager, or appoints one under a charge, must send a statement not later than 7 days after that date |
-| [s.348(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The statement gives the name, the address and the identity number of the receiver or manager |
-| [s.349(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A mortgagee who takes possession must send a statement not later than 7 days after the date of entering into possession |
-| [s.350(2)](https://www.elegislation.gov.hk/hk/cap622!en) | A receiver or manager who stops must send a statement not later than 7 days after that date |
-
-Companies (Winding Up and Miscellaneous Provisions) Ordinance (Cap. 32): the notice to the company of the appointment, the statement of affairs, and the receiver's accounts.
-
-#### FORM SAMPLE: Form NM5
-
-Sample: NM5_sample.pdf
-
-| Box on Form NM5 | What to write |
-| --- | --- |
-| Business Registration Number | The first 8 digits of the business registration number |
-| 1 Company Name | The name of the company for which the receiver or manager is appointed |
-| 2A Mode of Appointment | A tick for a Court order (with the action number and the date) or for an instrument (with its description and date) |
-| 2B Date of Appointment | The date (day, month, year) |
-| 2C Particulars of Receiver or Manager | The name, the address and the identity card or passport number of each receiver or manager |
-| Signed, Name, Date | The signature of the person who got the order or made the appointment |
+Cap. 622: s.348(1), s.348(2), s.349(1), s.350(2)
 
 ### 中文（繁體）
 
@@ -113,26 +91,4 @@ Sample: NM5_sample.pdf
 
 #### 法例
 
-《公司條例》(第622章)：
-
-| 條文 | 內容 |
-| --- | --- |
-| [第348(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 取得委任接管人或經理人的命令的人，或根據押記委任接管人或經理人的人，必須在該日期後的7日內送交陳述 |
-| [第348(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 陳述須載有接管人或經理人的姓名或名稱、地址及身分證明文件號碼 |
-| [第349(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 取得管有的承按人必須在取得管有日期後的7日內送交陳述 |
-| [第350(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 停任的接管人或經理人必須在該日期後的7日內送交陳述 |
-
-《公司(清盤及雜項條文)條例》(第32章)：給公司的委任通知、資產負債狀況說明書，以及接管人的帳目。
-
-#### 表格樣本：表格NM5
-
-Sample: NM5_sample.pdf
-
-| 表格NM5的欄目 | 填寫內容 |
-| --- | --- |
-| 商業登記號碼 Business Registration Number | 商業登記號碼的首8位數字 |
-| 1 公司名稱 Company Name | 獲委任接管人或經理人的公司的名稱 |
-| 2A 委任方式 Mode of Appointment | 就法院命令（連同訴訟編號及日期）或文書（連同其描述及日期）加上剔號 |
-| 2B 委任日期 Date of Appointment | 日期（日、月、年） |
-| 2C 接管人或經理人的詳情 Particulars of Receiver or Manager | 每名接管人或經理人的姓名或名稱、地址及身分證或護照號碼 |
-| 簽署、姓名、日期 Signed, Name, Date | 取得命令或作出委任的人的簽署 |
+Cap. 622: 第348(1)條, 第348(2)條, 第349(1)條, 第350(2)條

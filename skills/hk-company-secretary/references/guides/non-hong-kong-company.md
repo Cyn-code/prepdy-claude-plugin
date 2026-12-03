@@ -67,38 +67,7 @@ Example: if the company sets up an office in Hong Kong on 1 June, send Form NN1 
 
 #### LAW
 
-Companies Ordinance (Cap. 622):
-
-| Section | What it says |
-| --- | --- |
-| [s.776(2)](https://www.elegislation.gov.hk/hk/cap622!en) | A non-Hong Kong company must apply for registration not later than one month after it sets up a place of business in Hong Kong |
-| [s.777(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The Registrar registers the company and issues a certificate of registration |
-| [s.778(2)](https://www.elegislation.gov.hk/hk/cap622!en) | A return for a change of name must be sent not later than one month after the change |
-| [s.786(3)](https://www.elegislation.gov.hk/hk/cap622!en) | A return for a new authorized representative must be sent not later than one month after the last one stops |
-| [s.787(3)](https://www.elegislation.gov.hk/hk/cap622!en) | The Registrar must be told not later than one month after the date of a notice of termination |
-| [s.788(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The annual return must be sent not later than 42 days after each anniversary of the certificate of registration |
-| [s.788(3)](https://www.elegislation.gov.hk/hk/cap622!en) | The fine for the company, each responsible person and each agent |
-| [s.789(1)](https://www.elegislation.gov.hk/hk/cap622!en) | When the company must send its accounts |
-| [s.791(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A return for a change in the constitution, the officers, the authorized representatives or the addresses must be sent not later than one month after the change |
-| [s.793(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A notice of liquidation must be sent not later than 15 days after the later of two dates |
-| [s.794(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A notice must be sent not later than 7 days after the company stops its place of business in Hong Kong |
-| [s.795(1)](https://www.elegislation.gov.hk/hk/cap622!en) | An authorized representative must send a notice not later than 15 days after the dissolution of the company |
-| [s.805A](https://www.elegislation.gov.hk/hk/cap622!en) | Regulations can require a non-Hong Kong company to show its name and other information |
-
-#### FORM SAMPLE: Form NN1
-
-Sample: NN1_Specimen-e.pdf
-
-| Box on Form NN1 | What to write |
-| --- | --- |
-| 1 Company Name | The name of the company in its place of incorporation, and a certified translation if necessary |
-| 2 Place of Incorporation | The country or region where the company was formed |
-| 3 Principal Place of Business in Hong Kong | The date when it was set up, the address, the email address and a Hong Kong telephone number |
-| 4 Offices in the Place of Incorporation | The address of the registered office and of the principal place of business there |
-| Directors and company secretary | The details of each director and of the company secretary |
-| Authorized Representative | The name, the Hong Kong address and the identity details of each authorized representative |
-| Accounts | A statement of whether the company must publish its accounts, and the latest accounts if it must |
-| Signed, Name, Date | The signature of a director, the company secretary or an authorized representative |
+Cap. 622: s.776(2), s.777(1), s.778(2), s.786(3), s.787(3), s.788(1), s.788(3), s.789(1), s.791(1), s.793(1), s.794(1), s.795(1), s.805A
 
 ### 中文（繁體）
 
@@ -161,35 +130,4 @@ Sample: NN1_Specimen-e.pdf
 
 #### 法例
 
-《公司條例》(第622章)：
-
-| 條文 | 內容 |
-| --- | --- |
-| [第776(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 非香港公司必須在香港設立營業地點後的一個月內申請註冊 |
-| [第777(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 處長把公司註冊並發出註冊證明書 |
-| [第778(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 更改名稱的申報表必須在更改後的一個月內送交 |
-| [第786(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 新獲授權代表的申報表必須在最後一名獲授權代表停任後的一個月內送交 |
-| [第787(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 必須在終止通知日期後的一個月內通知處長 |
-| [第788(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 周年申報表必須在註冊證明書的每個周年日後的42日內送交 |
-| [第788(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司、每名責任人及每名代理人的罰款 |
-| [第789(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司何時必須送交帳目 |
-| [第791(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 章程文件、高級人員、獲授權代表或地址有更改的申報表，必須在更改後的一個月內送交 |
-| [第793(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 清盤通知必須在兩個日期中較後者之後的15日內送交 |
-| [第794(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 通知必須在公司不再在香港設有營業地點後的7日內送交 |
-| [第795(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 獲授權代表必須在公司解散後的15日內送交通知 |
-| [第805A條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 規例可規定非香港公司展示其名稱及其他資料 |
-
-#### 表格樣本：表格NN1
-
-Sample: NN1_Specimen-c.pdf
-
-| 表格NN1的欄目 | 填寫內容 |
-| --- | --- |
-| 1 公司名稱 Company Name | 公司在成立為法團的地方的名稱，如有需要，另加經核證的譯名 |
-| 2 成立為法團所在地方 Place of Incorporation | 公司成立所在的國家或地區 |
-| 3 在香港的主要營業地點 Principal Place of Business in Hong Kong | 設立日期、地址、電郵地址及香港電話號碼 |
-| 4 在成立為法團的地方的辦事處 Offices in the Place of Incorporation | 當地註冊辦事處及主要營業地點的地址 |
-| 董事及公司秘書 | 每名董事及公司秘書的詳情 |
-| 獲授權代表 Authorized Representative | 每名獲授權代表的姓名或名稱、香港地址及身分詳情 |
-| 帳目 Accounts | 公司是否必須公布帳目的陳述，如必須公布，則附上最近期的帳目 |
-| 簽署、姓名、日期 Signed, Name, Date | 一名董事、公司秘書或獲授權代表的簽署 |
+Cap. 622: 第776(2)條, 第777(1)條, 第778(2)條, 第786(3)條, 第787(3)條, 第788(1)條, 第788(3)條, 第789(1)條, 第791(1)條, 第793(1)條, 第794(1)條, 第795(1)條, 第805A條

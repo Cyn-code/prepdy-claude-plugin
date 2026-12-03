@@ -51,37 +51,7 @@ Example: if the shares are delivered to the company on 1 June, send Form NSC2 on
 
 #### LAW
 
-Companies Ordinance (Cap. 622):
-
-| Section | What it says |
-| --- | --- |
-| [s.234(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A company can issue redeemable shares |
-| [s.236(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A company can buy back its own shares under this Division |
-| [s.236(3)](https://www.elegislation.gov.hk/hk/cap622!en) | No buy-back if no member would then hold shares other than redeemable shares |
-| [s.244(1)](https://www.elegislation.gov.hk/hk/cap622!en) | An unlisted company can buy back its shares under a contract that a special resolution authorizes first |
-| [s.245(2)](https://www.elegislation.gov.hk/hk/cap622!en) | A copy of the contract must be made available to the members |
-| [s.246(2)](https://www.elegislation.gov.hk/hk/cap622!en) | A member who holds the shares in the contract does not count for a written resolution |
-| [s.257(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The shares must be paid for on the redemption or the buy-back |
-| [s.257(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The payment can be out of distributable profits, a new issue of shares, or capital |
-| [s.258(2)](https://www.elegislation.gov.hk/hk/cap622!en) | A payment out of capital must be made not earlier than 5 weeks and not later than 7 weeks after the special resolution |
-| [s.259(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The special resolution must be passed not later than 15 days after the date of the solvency statement |
-| [s.268](https://www.elegislation.gov.hk/hk/cap622!en) | Only fully paid shares can be redeemed or bought back |
-| [s.269(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The shares are cancelled on the redemption or the buy-back |
-| [s.270(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must send a return not later than 15 days after the shares are delivered to it |
-| [s.270(4)](https://www.elegislation.gov.hk/hk/cap622!en) | The fine for the company and for each responsible person |
-
-#### FORM SAMPLE: Form NSC2
-
-Sample: NSC2_sample.pdf
-
-| Box on Form NSC2 | What to write |
-| --- | --- |
-| Business Registration Number | The first 8 digits of the business registration number |
-| 1 Company Name | The name exactly as on the Certificate of Incorporation or the Certificate of Change of Name |
-| 2 Details of Shares Redeemed or Bought Back | For each class: the number of shares and the date when they were delivered to the company |
-| 3 Particulars of Payment | Only for a payment out of capital: the amount and the date of the payment |
-| 4 Statement of Capital | For each class after the redemption or buy-back: the currency, the number of shares, the total amount, the amount paid and the amount not paid |
-| Signed, Name, Date | The signature and name of a director or the company secretary, with the title that does not apply deleted |
+Cap. 622: s.234(1), s.236(1), s.236(3), s.244(1), s.245(2), s.246(2), s.257(1), s.257(2), s.258(2), s.259(2), s.268, s.269(1), s.270(1), s.270(4)
 
 ### 中文（繁體）
 
@@ -127,34 +97,4 @@ Sample: NSC2_sample.pdf
 
 #### 法例
 
-《公司條例》(第622章)：
-
-| 條文 | 內容 |
-| --- | --- |
-| [第234(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司可發行可贖回股份 |
-| [第236(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司可根據本分部回購本身的股份 |
-| [第236(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 如回購後再沒有股東持有可贖回股份以外的股份，不得回購 |
-| [第244(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 非上市公司可根據事先獲特別決議批准的合約回購股份 |
-| [第245(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 合約的文本必須提供予股東 |
-| [第246(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 持有合約所涉股份的股東不計入書面決議的合資格股東 |
-| [第257(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 股份的款項必須在贖回或回購時支付 |
-| [第257(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 款項可從可分派利潤、發行新股份所得的款項或資本中撥付 |
-| [第258(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 從資本中撥款必須在特別決議後不早於5個星期及不遲於7個星期作出 |
-| [第259(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 特別決議必須在償付能力陳述日期後的15日內通過 |
-| [第268條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 只有已繳足股款的股份才可贖回或回購 |
-| [第269(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 股份在贖回或回購時註銷 |
-| [第270(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須在股份交付公司後的15日內送交申報表 |
-| [第270(4)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司及每名責任人的罰款 |
-
-#### 表格樣本：表格NSC2
-
-Sample: NSC2_sample.pdf
-
-| 表格NSC2的欄目 | 填寫內容 |
-| --- | --- |
-| 商業登記號碼 Business Registration Number | 商業登記號碼的首8位數字 |
-| 1 公司名稱 Company Name | 與公司註冊證明書或公司更改名稱證明書上的名稱完全相同 |
-| 2 贖回或回購股份的詳情 Details of Shares Redeemed or Bought Back | 每一類別的股份數目，以及股份交付公司的日期 |
-| 3 付款詳情 Particulars of Payment | 只在從資本中撥款時填寫：付款的款額及日期 |
-| 4 股本說明 Statement of Capital | 贖回或回購後每一類別的貨幣、股份數目、總款額、已繳款額及未繳款額 |
-| 簽署、姓名、日期 Signed, Name, Date | 一名董事或公司秘書的簽署及姓名，並刪去不適用的職銜 |
+Cap. 622: 第234(1)條, 第236(1)條, 第236(3)條, 第244(1)條, 第245(2)條, 第246(2)條, 第257(1)條, 第257(2)條, 第258(2)條, 第259(2)條, 第268條, 第269(1)條, 第270(1)條, 第270(4)條

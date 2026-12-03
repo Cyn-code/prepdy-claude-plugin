@@ -52,36 +52,7 @@ Example: if the members pass the special resolution on 1 June and the change tak
 
 #### LAW
 
-Companies Ordinance (Cap. 622):
-
-| Section | What it says |
-| --- | --- |
-| [s.87(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A company can alter its articles |
-| [s.87(3)](https://www.elegislation.gov.hk/hk/cap622!en) | A change must not be inconsistent with the rights of a class of shares, unless the class rights are varied under section 180 |
-| [s.88(2)](https://www.elegislation.gov.hk/hk/cap622!en) | A company can alter its articles only by special resolution |
-| [s.88(3)](https://www.elegislation.gov.hk/hk/cap622!en) | An ordinary resolution can change the maximum number of shares that the company can issue |
-| [s.88(5)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must send a notice and a certified copy of the altered articles not later than 15 days after the change takes effect |
-| [s.88(6)](https://www.elegislation.gov.hk/hk/cap622!en) | The fine for the company and for each responsible person |
-| [s.89(2)](https://www.elegislation.gov.hk/hk/cap622!en) | A company can change its objects by a special resolution, with notice to all the members |
-| [s.90(3)](https://www.elegislation.gov.hk/hk/cap622!en) | An existing company can change by special resolution a provision that was in its memorandum of association |
-| [s.92(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A member is not bound by a change that increases the shares or the money that the member must give |
-| [s.93(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must put the change into every copy of the articles that it issues later |
-| [s.94(2)](https://www.elegislation.gov.hk/hk/cap622!en) | A private company that stops being private must send a notice of the change of status not later than 15 days after the change takes effect |
-| [s.97(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must give a member a copy of the articles not later than 7 days after a request, without a fee |
-| [s.622(2)](https://www.elegislation.gov.hk/hk/cap622!en) | A copy of the special resolution must go to the Registrar not later than 15 days after it passes |
-
-#### FORM SAMPLE: Form NAA1
-
-Sample: NAA1_sample.pdf
-
-| Box on Form NAA1 | What to write |
-| --- | --- |
-| Business Registration Number | The first 8 digits of the business registration number |
-| 1 Company Name | The name exactly as on the Certificate of Incorporation or the Certificate of Change of Name |
-| 2A Notice of Alteration | A tick in "Special resolution or ordinary resolution", or in "An order of the Court" |
-| 2B Date on which the Alteration Takes Effect | The date when the change takes effect (day, month, year) |
-| Signed, Name, Date | The signature and name of a director or the company secretary, with the title that does not apply deleted |
-| With the form | A certified copy of the articles as altered |
+Cap. 622: s.87(1), s.87(3), s.88(2), s.88(3), s.88(5), s.88(6), s.89(2), s.90(3), s.92(1), s.93(1), s.94(2), s.97(1), s.622(2)
 
 ### 中文（繁體）
 
@@ -128,33 +99,4 @@ Sample: NAA1_sample.pdf
 
 #### 法例
 
-《公司條例》(第622章)：
-
-| 條文 | 內容 |
-| --- | --- |
-| [第87(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司可修改其章程細則 |
-| [第87(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 修改不得與某類別股份的權利有抵觸，但類別權利根據第180條更改的除外 |
-| [第88(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司只可藉特別決議修改其章程細則 |
-| [第88(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司可發行的股份數目上限可藉普通決議更改 |
-| [第88(5)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須在修改生效後的15日內送交通知及經核證的經修改章程細則文本 |
-| [第88(6)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司及每名責任人的罰款 |
-| [第89(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司可藉特別決議更改其宗旨，並須通知全體股東 |
-| [第90(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 原有公司可藉特別決議修改原載於其組織章程大綱的條文 |
-| [第92(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 如修改增加股東須認購的股份或須繳付的款項，該股東不受約束 |
-| [第93(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須把修改載入其後發出的每份章程細則文本 |
-| [第94(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 不再屬私人公司的公司，必須在修改生效後的15日內送交更改地位通知 |
-| [第97(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須在收到要求後的7日內免費向股東提供章程細則文本 |
-| [第622(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 特別決議的文本必須在通過後的15日內送交處長 |
-
-#### 表格樣本：表格NAA1
-
-Sample: NAA1_sample.pdf
-
-| 表格NAA1的欄目 | 填寫內容 |
-| --- | --- |
-| 商業登記號碼 Business Registration Number | 商業登記號碼的首8位數字 |
-| 1 公司名稱 Company Name | 與公司註冊證明書或公司更改名稱證明書上的名稱完全相同 |
-| 2A 修改通知 Notice of Alteration | 在「特別決議或普通決議」或「原訟法庭命令」加上剔號 |
-| 2B 修改的生效日期 Date on which the Alteration Takes Effect | 修改生效的日期（日、月、年） |
-| 簽署、姓名、日期 Signed, Name, Date | 一名董事或公司秘書的簽署及姓名，並刪去不適用的職銜 |
-| 連同表格送交 | 經修改的章程細則的核證文本 |
+Cap. 622: 第87(1)條, 第87(3)條, 第88(2)條, 第88(3)條, 第88(5)條, 第88(6)條, 第89(2)條, 第90(3)條, 第92(1)條, 第93(1)條, 第94(2)條, 第97(1)條, 第622(2)條

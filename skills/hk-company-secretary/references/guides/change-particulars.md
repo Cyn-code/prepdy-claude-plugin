@@ -44,34 +44,7 @@ Example: if a director changes address on 1 June, send Form ND2B on or before 16
 
 #### LAW
 
-Companies Ordinance (Cap. 622):
-
-| Section | What it says |
-| --- | --- |
-| [s.645(4)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must send a notice not later than 15 days after a change in the register of directors |
-| [s.645(6)](https://www.elegislation.gov.hk/hk/cap622!en) | The fine for the company and for each responsible person |
-| [s.646(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A director must tell the company about the details that the company needs for its register |
-| [s.650(4)](https://www.elegislation.gov.hk/hk/cap622!en) | The correspondence address of a company secretary must be in Hong Kong and must not be a post office box |
-| [s.652(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must send a notice not later than 15 days after a change in the register of company secretaries |
-| [s.652(3)](https://www.elegislation.gov.hk/hk/cap622!en) | The fine for the company and for each responsible person |
-| [s.653(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A company secretary must tell the company about the details that the company needs for its register |
-
-#### FORM SAMPLE: Form ND2B
-
-Sample: ND2B_Specimen-e.pdf
-
-| Box on Form ND2B | What to write |
-| --- | --- |
-| Business Registration Number | The first 8 digits of the business registration number |
-| 1 Company Name | The name exactly as on the Certificate of Incorporation or the Certificate of Change of Name |
-| 2A Capacity | Put a tick for each office of the person: Company Secretary, Director, Alternate Director |
-| 2A Name, Identification | The name and the first part of the identity card number, as the Companies Registry shows them now |
-| 2B Details of Change(s) | Fill in only the items that change (write the new detail and its effective date) |
-| 2B (d) Usual Residential Address of Director | Write only the effective date here (write the new address on the PI-ND2B sheet) |
-| 2B (i) Trust or Company Service Provider Licence | For a company secretary only: the licence number, or the reason why a licence is not necessary |
-| 3 Change in Particulars (Body Corporate) | Use this section when the director or the company secretary is a company |
-| Signed, Name, Date | The signature and name of a director or the company secretary |
-| PI-ND2B sheet | The new usual residential address and the new full identity card number |
+Cap. 622: s.645(4), s.645(6), s.646(1), s.650(4), s.652(2), s.652(3), s.653(1)
 
 ### 中文（繁體）
 
@@ -111,31 +84,4 @@ Sample: ND2B_Specimen-e.pdf
 
 #### 法例
 
-《公司條例》(第622章)：
-
-| 條文 | 內容 |
-| --- | --- |
-| [第645(4)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須在董事登記冊有更改後的15日內送交通知 |
-| [第645(6)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司及每名責任人的罰款 |
-| [第646(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 董事必須把公司登記冊所需的資料通知公司 |
-| [第650(4)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司秘書的通訊地址必須在香港，並且不得是郵政信箱 |
-| [第652(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須在公司秘書登記冊有更改後的15日內送交通知 |
-| [第652(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司及每名責任人的罰款 |
-| [第653(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司秘書必須把公司登記冊所需的資料通知公司 |
-
-#### 表格樣本：表格ND2B
-
-Sample: ND2B_Specimen-c.pdf
-
-| 表格ND2B的欄目 | 填寫內容 |
-| --- | --- |
-| 商業登記號碼 Business Registration Number | 商業登記號碼的首8位數字 |
-| 1 公司名稱 Company Name | 與公司註冊證明書或公司更改名稱證明書上的名稱完全相同 |
-| 2A 身分 Capacity | 就該人的每項職位加上剔號：公司秘書、董事、候補董事 |
-| 2A 姓名、身分識別 Name, Identification | 姓名及身分證號碼的首部分，與公司註冊處現時顯示的相同 |
-| 2B 更改詳情 Details of Change(s) | 只填寫有更改的項目（填寫新資料及其生效日期） |
-| 2B (d) 董事的通常住址 Usual Residential Address of Director | 此處只填寫生效日期（新地址填寫在PI-ND2B頁） |
-| 2B (i) 信託或公司服務提供者牌照 Trust or Company Service Provider Licence | 只適用於公司秘書：牌照號碼，或無須領牌的理由 |
-| 3 更改詳情（法人團體） Change in Particulars (Body Corporate) | 董事或公司秘書是法人團體時使用此部分 |
-| 簽署、姓名、日期 Signed, Name, Date | 一名董事或公司秘書的簽署及姓名 |
-| PI-ND2B頁 | 新的通常住址及新的完整身分證號碼 |
+Cap. 622: 第645(4)條, 第645(6)條, 第646(1)條, 第650(4)條, 第652(2)條, 第652(3)條, 第653(1)條

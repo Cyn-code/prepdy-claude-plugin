@@ -44,31 +44,7 @@ Example: if the company starts a branch register in Singapore on 1 June, send Fo
 
 #### LAW
 
-Companies Ordinance (Cap. 622):
-
-| Section | What it says |
-| --- | --- |
-| [s.636(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A company with a share capital can keep a branch register outside Hong Kong if its articles allow it |
-| [s.636(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must send a notice not later than 15 days after it starts to keep the branch register |
-| [s.636(3)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must send a notice not later than 15 days after a change of the address |
-| [s.636(4)](https://www.elegislation.gov.hk/hk/cap622!en) | The fine for the company and for each responsible person |
-| [s.637(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The branch register is kept in the same way as the register of members |
-| [s.637(3)](https://www.elegislation.gov.hk/hk/cap622!en) | A duplicate is kept in Hong Kong, and a copy of each entry goes to the registered office not later than 15 days after the entry |
-| [s.639(2)](https://www.elegislation.gov.hk/hk/cap622!en) | When a branch register stops, its entries move to another branch register in the same place or to the register of members |
-| [s.639(3)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must send a notice not later than 15 days after it stops the branch register |
-
-#### FORM SAMPLE: Form NR4
-
-Sample: NR4_sample.pdf
-
-| Box on Form NR4 | What to write |
-| --- | --- |
-| Business Registration Number | The first 8 digits of the business registration number |
-| 1 Company Name | The name exactly as on the Certificate of Incorporation or the Certificate of Change of Name |
-| 2 Commencement of Keeping a Branch Register | The address outside Hong Kong where the branch register is kept, and the effective date |
-| 3 Change in the Address | Only for a change: the previous address, the new address and the effective date |
-| 4 Discontinuance | Only when the company stops the branch register: the address and the date |
-| Signed, Name, Date | The signature and name of a director or the company secretary, with the title that does not apply deleted |
+Cap. 622: s.636(1), s.636(2), s.636(3), s.636(4), s.637(1), s.637(3), s.639(2), s.639(3)
 
 ### 中文（繁體）
 
@@ -107,28 +83,4 @@ Sample: NR4_sample.pdf
 
 #### 法例
 
-《公司條例》(第622章)：
-
-| 條文 | 內容 |
-| --- | --- |
-| [第636(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 有股本的公司如獲章程細則批准，可在香港以外地方備存登記支冊 |
-| [第636(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須在開始備存登記支冊後的15日內送交通知 |
-| [第636(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須在地址更改後的15日內送交通知 |
-| [第636(4)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司及每名責任人的罰款 |
-| [第637(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 登記支冊須以備存股東登記冊的相同方式備存 |
-| [第637(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 複本須備存於香港，而每項記項的文本須在記入後的15日內送交註冊辦事處 |
-| [第639(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 登記支冊停止備存時，其記項須轉移至同一地方的另一登記支冊或股東登記冊 |
-| [第639(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須在停止備存登記支冊後的15日內送交通知 |
-
-#### 表格樣本：表格NR4
-
-Sample: NR4_sample.pdf
-
-| 表格NR4的欄目 | 填寫內容 |
-| --- | --- |
-| 商業登記號碼 Business Registration Number | 商業登記號碼的首8位數字 |
-| 1 公司名稱 Company Name | 與公司註冊證明書或公司更改名稱證明書上的名稱完全相同 |
-| 2 開始備存登記支冊 Commencement of Keeping a Branch Register | 備存登記支冊的香港以外地址，以及生效日期 |
-| 3 更改地址 Change in the Address | 只在更改時填寫：原地址、新地址及生效日期 |
-| 4 停止備存 Discontinuance | 只在公司停止備存登記支冊時填寫：地址及日期 |
-| 簽署、姓名、日期 Signed, Name, Date | 一名董事或公司秘書的簽署及姓名，並刪去不適用的職銜 |
+Cap. 622: 第636(1)條, 第636(2)條, 第636(3)條, 第636(4)條, 第637(1)條, 第637(3)條, 第639(2)條, 第639(3)條

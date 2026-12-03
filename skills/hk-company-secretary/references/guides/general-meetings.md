@@ -55,42 +55,7 @@ Example: if a general meeting for a special resolution is on 20 June, send the n
 
 #### LAW
 
-Companies Ordinance (Cap. 622):
-
-| Section | What it says |
-| --- | --- |
-| [s.563(1)](https://www.elegislation.gov.hk/hk/cap622!en) | An ordinary resolution passes by a simple majority |
-| [s.564(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A special resolution passes by a majority of at least 75% |
-| [s.564(4)](https://www.elegislation.gov.hk/hk/cap622!en) | The notice must include the text of a special resolution and say that it is a special resolution |
-| [s.565](https://www.elegislation.gov.hk/hk/cap622!en) | The directors can call a general meeting |
-| [s.566(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The directors must call a meeting if members with at least 5% of the votes ask for it |
-| [s.567(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The directors must call that meeting not later than 21 days after the request |
-| [s.567(2)](https://www.elegislation.gov.hk/hk/cap622!en) | That meeting must be not later than 28 days after the notice |
-| [s.571(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The notice: at least 21 days for an annual general meeting, at least 14 days for other meetings of a limited company |
-| [s.571(3)](https://www.elegislation.gov.hk/hk/cap622!en) | The members can agree to shorter notice |
-| [s.576(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The contents of the notice |
-| [s.585(1)](https://www.elegislation.gov.hk/hk/cap622!en) | One member is a quorum if the company has only one member |
-| [s.585(3)](https://www.elegislation.gov.hk/hk/cap622!en) | In other cases, 2 members present in person or by proxy are a quorum |
-| [s.588(1)](https://www.elegislation.gov.hk/hk/cap622!en) | On a show of hands, each member present and each proxy has one vote |
-| [s.588(3)](https://www.elegislation.gov.hk/hk/cap622!en) | On a poll, each share has one vote |
-| [s.591(2)](https://www.elegislation.gov.hk/hk/cap622!en) | Who can demand a poll |
-| [s.596(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A member can appoint a proxy to attend, speak and vote |
-| [s.597(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The notice must tell the members about the right to appoint a proxy |
-| [s.598(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The articles cannot require a proxy form more than 48 hours before the meeting |
-| [s.606(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A member that is a company can name a representative by a resolution of its directors |
-| [s.618(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must keep the minutes of general meetings |
-
-Model Articles for Private Companies Limited by Shares (Cap. 622H, Schedule 2). These rules apply if the articles of the company use the model articles:
-
-| Model article | What it says |
-| --- | --- |
-| [model article 35(1)](https://www.elegislation.gov.hk/hk/cap622H!en) | An annual general meeting needs a notice of at least 21 days in writing |
-| [model article 35(2)](https://www.elegislation.gov.hk/hk/cap622H!en) | Other general meetings need a notice of at least 14 days in writing |
-| [model article 35(3)](https://www.elegislation.gov.hk/hk/cap622H!en) | The day of the notice and the day of the meeting do not count |
-| [model article 39(1)](https://www.elegislation.gov.hk/hk/cap622H!en) | Two members present in person or by proxy are a quorum |
-| [model article 40(1)](https://www.elegislation.gov.hk/hk/cap622H!en) | The chairperson of the board is the chairperson of the general meeting |
-| [model article 45(2)](https://www.elegislation.gov.hk/hk/cap622H!en) | The chairperson, 2 members, or members with at least 5% of the votes can demand a poll |
-| [model article 51(1)](https://www.elegislation.gov.hk/hk/cap622H!en) | A proxy notice must reach the company at least 48 hours before the meeting |
+Cap. 622: s.563(1), s.564(1), s.564(4), s.565, s.566(2), s.567(1), s.567(2), s.571(1), s.571(3), s.576(1), s.585(1), s.585(3), s.588(1), s.588(3), s.591(2), s.596(1), s.597(1), s.598(2), s.606(1), s.618(1), Model article, model article 35(1), model article 35(2), model article 35(3), model article 39(1), model article 40(1), model article 45(2), model article 51(1)
 
 ### 中文（繁體）
 
@@ -141,39 +106,4 @@ Model Articles for Private Companies Limited by Shares (Cap. 622H, Schedule 2). 
 
 #### 法例
 
-《公司條例》(第622章)：
-
-| 條文 | 內容 |
-| --- | --- |
-| [第563(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 普通決議以簡單多數票通過 |
-| [第564(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 特別決議以最少75%的多數票通過 |
-| [第564(4)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 通知必須載有特別決議的全文，並述明它是特別決議 |
-| [第565條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 董事可召開股東大會 |
-| [第566(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 如持有最少5%表決權的股東提出要求，董事必須召開大會 |
-| [第567(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 董事必須在收到要求後的21日內召開該大會 |
-| [第567(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 該大會必須在通知發出後的28日內舉行 |
-| [第571(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 通知期：股東周年大會最少21日，有限公司的其他大會最少14日 |
-| [第571(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 股東可同意縮短通知期 |
-| [第576(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 通知的內容 |
-| [第585(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 如公司只有一名股東，一名股東即構成法定人數 |
-| [第585(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 在其他情況，2名親身或委任代表出席的股東構成法定人數 |
-| [第588(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 舉手表決時，每名出席的股東及每名代表各有一票 |
-| [第588(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 投票表決時，每一股份有一票 |
-| [第591(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 誰可要求投票表決 |
-| [第596(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 股東可委任代表出席、發言及表決 |
-| [第597(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 通知必須告知股東有委任代表的權利 |
-| [第598(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 章程細則不得要求代表委任表格早於大會前48小時送達 |
-| [第606(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 屬法人團體的股東，可藉其董事的決議指定代表 |
-| [第618(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須備存股東大會的會議紀錄 |
-
-《私人股份有限公司的章程細則範本》(第622H章附表2)。如公司的章程細則採用章程細則範本，以下規則適用：
-
-| 章程細則範本 | 內容 |
-| --- | --- |
-| [章程細則範本第35(1)條](https://www.elegislation.gov.hk/hk/cap622H!zh-Hant-HK) | 股東周年大會需要最少21日的書面通知 |
-| [章程細則範本第35(2)條](https://www.elegislation.gov.hk/hk/cap622H!zh-Hant-HK) | 其他股東大會需要最少14日的書面通知 |
-| [章程細則範本第35(3)條](https://www.elegislation.gov.hk/hk/cap622H!zh-Hant-HK) | 送達通知當日及舉行大會當日不計算在內 |
-| [章程細則範本第39(1)條](https://www.elegislation.gov.hk/hk/cap622H!zh-Hant-HK) | 兩名親身或委任代表出席的股東構成法定人數 |
-| [章程細則範本第40(1)條](https://www.elegislation.gov.hk/hk/cap622H!zh-Hant-HK) | 董事會主席擔任股東大會的主席 |
-| [章程細則範本第45(2)條](https://www.elegislation.gov.hk/hk/cap622H!zh-Hant-HK) | 主席、2名股東，或持有最少5%表決權的股東可要求投票表決 |
-| [章程細則範本第51(1)條](https://www.elegislation.gov.hk/hk/cap622H!zh-Hant-HK) | 代表通知書必須在大會前最少48小時送達公司 |
+Cap. 622: 第563(1)條, 第564(1)條, 第564(4)條, 第565條, 第566(2)條, 第567(1)條, 第567(2)條, 第571(1)條, 第571(3)條, 第576(1)條, 第585(1)條, 第585(3)條, 第588(1)條, 第588(3)條, 第591(2)條, 第596(1)條, 第597(1)條, 第598(2)條, 第606(1)條, 第618(1)條, 章程細則範本, 章程細則範本第35(1)條, 章程細則範本第35(2)條, 章程細則範本第35(3)條, 章程細則範本第39(1)條, 章程細則範本第40(1)條, 章程細則範本第45(2)條, 章程細則範本第51(1)條

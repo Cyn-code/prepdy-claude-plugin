@@ -53,29 +53,7 @@ Example: if a transfer of shares arrives at the company on 1 June, write it in t
 
 #### LAW
 
-Companies Ordinance (Cap. 622):
-
-| Section | What it says |
-| --- | --- |
-| [s.627(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A company must keep a register of members |
-| [s.627(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The register shows the names and addresses, and the dates when each person starts and stops as a member |
-| [s.627(4)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must write the details not later than 2 months after it gets them |
-| [s.627(5)](https://www.elegislation.gov.hk/hk/cap622!en) | The entries about a past member can be destroyed 10 years after the person stops |
-| [s.627(7)](https://www.elegislation.gov.hk/hk/cap622!en) | The fine for the company and for each responsible person |
-| [s.628(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The register of members must be at the registered office or at a prescribed place |
-| [s.631(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A member can read the register of members without a fee |
-| [s.641(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A company must keep a register of directors |
-| [s.648(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A company must keep a register of company secretaries |
-| [s.653H(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A company must keep a significant controllers register |
-| [s.352(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A company must keep a register of charges |
-| [s.351(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A company must keep a copy of each document that creates a charge |
-| [s.308(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A company that issues a series of debentures must keep a register of debenture holders |
-| [s.618(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A company must keep the minutes of general meetings and copies of the written resolutions of the members |
-| [s.618(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must keep them for at least 10 years |
-| [s.481(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A company must record the minutes of directors' meetings and the directors' resolutions without a meeting |
-| [s.481(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must keep them for at least 10 years |
-| [s.373(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A company must keep accounting records |
-| [s.377(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must keep the accounting records for 7 years after the end of the financial year |
+Cap. 622: s.627(1), s.627(2), s.627(4), s.627(5), s.627(7), s.628(1), s.631(1), s.641(1), s.648(1), s.653H(1), s.352(1), s.351(1), s.308(1), s.618(1), s.618(2), s.481(1), s.481(2), s.373(1), s.377(2)
 
 ### 中文（繁體）
 
@@ -124,26 +102,4 @@ Companies Ordinance (Cap. 622):
 
 #### 法例
 
-《公司條例》(第622章)：
-
-| 條文 | 內容 |
-| --- | --- |
-| [第627(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須備存股東登記冊 |
-| [第627(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 登記冊顯示姓名及地址，以及每人成為股東及停任股東的日期 |
-| [第627(4)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須在收到資料後的2個月內記入 |
-| [第627(5)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 有關前股東的記項，可在該人停任10年後銷毀 |
-| [第627(7)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司及每名責任人的罰款 |
-| [第628(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 股東登記冊必須備存於註冊辦事處或訂明的地點 |
-| [第631(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 股東可免費查閱股東登記冊 |
-| [第641(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須備存董事登記冊 |
-| [第648(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須備存公司秘書登記冊 |
-| [第653H(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須備存重要控制人登記冊 |
-| [第352(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須備存押記登記冊 |
-| [第351(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須備存每份設立押記的文書的文本 |
-| [第308(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 發行一系列債權證的公司，必須備存債權證持有人登記冊 |
-| [第618(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須備存股東大會的會議紀錄及股東書面決議的文本 |
-| [第618(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須保存該等紀錄最少10年 |
-| [第481(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須記錄董事會議的會議紀錄及不經會議通過的董事決議 |
-| [第481(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須保存該等紀錄最少10年 |
-| [第373(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須備存會計紀錄 |
-| [第377(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須在財政年度結束後保存會計紀錄7年 |
+Cap. 622: 第627(1)條, 第627(2)條, 第627(4)條, 第627(5)條, 第627(7)條, 第628(1)條, 第631(1)條, 第641(1)條, 第648(1)條, 第653H(1)條, 第352(1)條, 第351(1)條, 第308(1)條, 第618(1)條, 第618(2)條, 第481(1)條, 第481(2)條, 第373(1)條, 第377(2)條

@@ -41,19 +41,7 @@ Example: if a director moves home on 1 June, send Form ND2B on or before 16 June
 
 #### LAW
 
-Companies Ordinance (Cap. 622):
-
-| Section | What it says |
-| --- | --- |
-| [s.49(1)](https://www.elegislation.gov.hk/hk/cap622!en) | On application, the Registrar can withhold a home address or a full identity number in a registered document |
-| [s.49(3)](https://www.elegislation.gov.hk/hk/cap622!en) | The Registrar shows the correspondence address in the application in place of the withheld address |
-| [s.49(4)](https://www.elegislation.gov.hk/hk/cap622!en) | Who can apply |
-| [s.54(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The Registrar must not show the public the usual residential address of a director or a full identity number |
-| [s.55(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The Registrar can make a protected address public when the director does not answer |
-| [s.58(3)](https://www.elegislation.gov.hk/hk/cap622!en) | On application, the Registrar can give protected information to a person named in the regulations |
-| [s.644(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A company can withhold the home address and the identity number of a director from a person who reads its register of directors |
-| [s.651(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A company can withhold the identity number of a company secretary from a person who reads its register |
-| [s.645(4)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must send a notice not later than 15 days after a change in the register of directors |
+Cap. 622: s.49(1), s.49(3), s.49(4), s.54(2), s.55(1), s.58(3), s.644(1), s.651(1), s.645(4)
 
 ### 中文（繁體）
 
@@ -91,16 +79,4 @@ Companies Ordinance (Cap. 622):
 
 #### 法例
 
-《公司條例》(第622章)：
-
-| 條文 | 內容 |
-| --- | --- |
-| [第49(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 處長可應申請，不提供已登記文件內的住址或完整身分證明文件號碼予公眾查閱 |
-| [第49(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 處長以申請內的通訊地址取代不予提供的地址 |
-| [第49(4)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 誰可提出申請 |
-| [第54(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 處長不得讓公眾查閱董事的通常住址或完整的身分證明文件號碼 |
-| [第55(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 如董事不回覆，處長可公開受保護地址 |
-| [第58(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 處長可應申請，向規例指明的人披露受保護資料 |
-| [第644(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司可不向查閱董事登記冊的人提供董事的住址及身分證明文件號碼 |
-| [第651(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司可不向查閱登記冊的人提供公司秘書的身分證明文件號碼 |
-| [第645(4)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須在董事登記冊有更改後的15日內送交通知 |
+Cap. 622: 第49(1)條, 第49(3)條, 第49(4)條, 第54(2)條, 第55(1)條, 第58(3)條, 第644(1)條, 第651(1)條, 第645(4)條

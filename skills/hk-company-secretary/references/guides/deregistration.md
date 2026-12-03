@@ -58,39 +58,7 @@ Example: if the Companies Registry publishes the first Gazette notice on 1 July 
 
 #### LAW
 
-Companies Ordinance (Cap. 622):
-
-| Section | What it says |
-| --- | --- |
-| [s.750(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A company, a director or a member can apply for deregistration |
-| [s.750(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The conditions for the application |
-| [s.750(3)](https://www.elegislation.gov.hk/hk/cap622!en) | The application needs the specified form, the fee and the notice of no objection from the Commissioner of Inland Revenue |
-| [s.750(6)](https://www.elegislation.gov.hk/hk/cap622!en) | The offence of false or misleading information |
-| [s.751(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The Registrar publishes a notice of the proposed deregistration in the Gazette |
-| [s.751(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The time for objections is 3 months after the notice |
-| [s.751(3)](https://www.elegislation.gov.hk/hk/cap622!en) | The Registrar deregisters the company by a second notice in the Gazette |
-| [s.751(6)](https://www.elegislation.gov.hk/hk/cap622!en) | The company is dissolved on deregistration |
-| [s.744(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The Registrar can send a letter to a company that seems not to do business |
-| [s.746(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The Registrar can strike the name of that company off the register |
-| [s.752(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The property of a dissolved company goes to the Government |
-| [s.756](https://www.elegislation.gov.hk/hk/cap622!en) | The liability of each director and member continues after the dissolution |
-| [s.765](https://www.elegislation.gov.hk/hk/cap622!en) | A person can apply to the Court to restore a dissolved company |
-| [s.766(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The time limit for that application is 20 years |
-
-#### FORM SAMPLE: Form NDR1
-
-Sample: NDR1_Specimen-e.pdf
-
-| Box on Form NDR1 | What to write |
-| --- | --- |
-| Business Registration Number | The first 8 digits of the business registration number |
-| 1 Company Name | The name exactly as on the Certificate of Incorporation or the Certificate of Change of Name |
-| 2A Capacity of Applicant | Put a tick in one box: the company, a director, or a member |
-| 2B Particulars of Applicant | The name, the correspondence address and the email address of the applicant |
-| 2C Nominated Person | If the applicant is the company: the natural person who gets the notice of the deregistration |
-| Statement | The applicant certifies that all the conditions are true |
-| Signed, Name, Date | The signature of the applicant (for the company, a director or the company secretary signs) |
-| Presentor's Reference | The name, address and telephone number of the person who sends the form |
+Cap. 622: s.750(1), s.750(2), s.750(3), s.750(6), s.751(1), s.751(2), s.751(3), s.751(6), s.744(1), s.746(1), s.752(1), s.756, s.765, s.766(1)
 
 ### 中文（繁體）
 
@@ -143,36 +111,4 @@ Sample: NDR1_Specimen-e.pdf
 
 #### 法例
 
-《公司條例》(第622章)：
-
-| 條文 | 內容 |
-| --- | --- |
-| [第750(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司、董事或股東可申請撤銷註冊 |
-| [第750(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 申請的條件 |
-| [第750(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 申請須有指明格式的表格、費用及稅務局局長的不反對通知 |
-| [第750(6)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 提供虛假或具誤導性資料的罪行 |
-| [第751(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 處長在憲報刊登建議撤銷註冊的公告 |
-| [第751(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 提出反對的期限是公告後的3個月 |
-| [第751(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 處長藉在憲報刊登第二份公告撤銷公司的註冊 |
-| [第751(6)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司在撤銷註冊時解散 |
-| [第744(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 處長可向看來沒有營業的公司發信 |
-| [第746(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 處長可從登記冊剔除該公司的名稱 |
-| [第752(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 已解散公司的財產歸屬政府 |
-| [第756條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 每名董事及股東的法律責任在解散後持續 |
-| [第765條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 任何人可向法院申請恢復已解散公司的註冊 |
-| [第766(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 該申請的時限是20年 |
-
-#### 表格樣本：表格NDR1
-
-Sample: NDR1_Specimen-c.pdf
-
-| 表格NDR1的欄目 | 填寫內容 |
-| --- | --- |
-| 商業登記號碼 Business Registration Number | 商業登記號碼的首8位數字 |
-| 1 公司名稱 Company Name | 與公司註冊證明書或公司更改名稱證明書上的名稱完全相同 |
-| 2A 申請人的身分 Capacity of Applicant | 在其中一個方格加上剔號：公司、董事或股東 |
-| 2B 申請人的資料 Particulars of Applicant | 申請人的姓名、通訊地址及電郵地址 |
-| 2C 獲提名的人 Nominated Person | 如申請人是公司：接收撤銷註冊通知書的自然人 |
-| 陳述 Statement | 申請人核證所有條件均屬真實 |
-| 簽署、姓名、日期 Signed, Name, Date | 申請人的簽署（如申請人是公司，由一名董事或公司秘書簽署） |
-| 提交人資料 Presentor's Reference | 送交表格的人的姓名、地址及電話號碼 |
+Cap. 622: 第750(1)條, 第750(2)條, 第750(3)條, 第750(6)條, 第751(1)條, 第751(2)條, 第751(3)條, 第751(6)條, 第744(1)條, 第746(1)條, 第752(1)條, 第756條, 第765條, 第766(1)條

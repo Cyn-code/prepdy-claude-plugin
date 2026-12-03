@@ -53,28 +53,7 @@ Example: if the company gets a stamped transfer on 1 June, have the new certific
 
 #### LAW
 
-Companies Ordinance (Cap. 622):
-
-| Section | What it says |
-| --- | --- |
-| [s.137](https://www.elegislation.gov.hk/hk/cap622!en) | A share certificate is proof of the title of the member, unless there is evidence against it |
-| [s.136(1)](https://www.elegislation.gov.hk/hk/cap622!en) | When each share must have a number |
-| [s.144(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must have the certificates ready not later than 2 months after an allotment |
-| [s.144(3)](https://www.elegislation.gov.hk/hk/cap622!en) | The fine for the company and for each responsible person |
-| [s.145(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The person can give a notice to the company to deliver the certificate in 10 days |
-| [s.155(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must have the certificates ready after a transfer |
-| [s.155(2)](https://www.elegislation.gov.hk/hk/cap622!en) | For a private company, the time is 2 months after the day when the company gets the transfer |
-| [s.155(3)](https://www.elegislation.gov.hk/hk/cap622!en) | This does not apply if the stamp duty is not paid, or if the company refuses the transfer |
-| [s.127(3)](https://www.elegislation.gov.hk/hk/cap622!en) | How a company executes a document without a common seal |
-
-Model Articles for Private Companies Limited by Shares (Cap. 622H, Schedule 2). These rules apply if the articles of the company use the model articles:
-
-| Model article | What it says |
-| --- | --- |
-| [model article 59(1)](https://www.elegislation.gov.hk/hk/cap622H!en) | The company must issue a certificate, without a fee, not later than 2 months after an allotment or a transfer |
-| [model article 60(1)](https://www.elegislation.gov.hk/hk/cap622H!en) | The certificate shows the number and the class of the shares, that they are fully paid, and their numbers |
-| [model article 60(2)](https://www.elegislation.gov.hk/hk/cap622H!en) | The certificate has the common seal, or is executed in a different way that the Ordinance allows |
-| [model article 62(1)](https://www.elegislation.gov.hk/hk/cap622H!en) | A member can get a replacement for a certificate that is damaged, lost or destroyed |
+Cap. 622: s.137, s.136(1), s.144(1), s.144(3), s.145(1), s.155(1), s.155(2), s.155(3), s.127(3), Model article, model article 59(1), model article 60(1), model article 60(2), model article 62(1)
 
 ### 中文（繁體）
 
@@ -123,25 +102,4 @@ Model Articles for Private Companies Limited by Shares (Cap. 622H, Schedule 2). 
 
 #### 法例
 
-《公司條例》(第622章)：
-
-| 條文 | 內容 |
-| --- | --- |
-| [第137條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 除非有相反證據，股份證明書是股東對股份的所有權的證明 |
-| [第136(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 每一股份何時必須有編號 |
-| [第144(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須在配發後的2個月內備妥證明書 |
-| [第144(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司及每名責任人的罰款 |
-| [第145(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 有關的人可向公司發出通知，要求在10日內交付證明書 |
-| [第155(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須在轉讓後備妥證明書 |
-| [第155(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 就私人公司而言，時限是公司收到轉讓當日後的2個月 |
-| [第155(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 如未繳付印花稅，或公司拒絕轉讓，此項不適用 |
-| [第127(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司不蓋法團印章而簽立文件的方法 |
-
-《私人股份有限公司的章程細則範本》(第622H章附表2)。如公司的章程細則採用章程細則範本，以下規則適用：
-
-| 章程細則範本 | 內容 |
-| --- | --- |
-| [章程細則範本第59(1)條](https://www.elegislation.gov.hk/hk/cap622H!zh-Hant-HK) | 公司必須在配發或轉讓後的2個月內免費發出證明書 |
-| [章程細則範本第60(1)條](https://www.elegislation.gov.hk/hk/cap622H!zh-Hant-HK) | 證明書顯示股份的數目及類別、股份已繳足股款，以及股份的編號 |
-| [章程細則範本第60(2)條](https://www.elegislation.gov.hk/hk/cap622H!zh-Hant-HK) | 證明書蓋上法團印章，或以條例容許的其他方式簽立 |
-| [章程細則範本第62(1)條](https://www.elegislation.gov.hk/hk/cap622H!zh-Hant-HK) | 證明書損毀、遺失或毀掉時，股東可獲補發 |
+Cap. 622: 第137條, 第136(1)條, 第144(1)條, 第144(3)條, 第145(1)條, 第155(1)條, 第155(2)條, 第155(3)條, 第127(3)條, 章程細則範本, 章程細則範本第59(1)條, 章程細則範本第60(1)條, 章程細則範本第60(2)條, 章程細則範本第62(1)條

@@ -47,46 +47,7 @@ Example: if the old company secretary stops and the new one starts on 1 June, se
 
 #### LAW
 
-Companies Ordinance (Cap. 622):
-
-| Section | What it says |
-| --- | --- |
-| [s.474(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A company must have a company secretary |
-| [s.474(4)](https://www.elegislation.gov.hk/hk/cap622!en) | A natural person must ordinarily live in Hong Kong, and a company must have its registered office or a place of business in Hong Kong |
-| [s.475(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The sole director of a private company must not also be the company secretary |
-| [s.475(3)](https://www.elegislation.gov.hk/hk/cap622!en) | A private company with one director cannot have as company secretary a company whose sole director is that same person |
-| [s.476(6)](https://www.elegislation.gov.hk/hk/cap622!en) | The fine when a company does not obey a direction to appoint a company secretary |
-| [s.477(2)](https://www.elegislation.gov.hk/hk/cap622!en) | When a company secretary resigns, the company must send a notice |
-| [s.477(3)](https://www.elegislation.gov.hk/hk/cap622!en) | The company secretary who resigns must send the notice if the company will not send it |
-| [s.477(5)](https://www.elegislation.gov.hk/hk/cap622!en) | A resignation that needs notice has no effect until the notice is given in writing |
-| [s.648(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A company must keep a register of company secretaries |
-| [s.650(4)](https://www.elegislation.gov.hk/hk/cap622!en) | The correspondence address must be in Hong Kong and must not be a post office box |
-| [s.652(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must send a notice not later than 15 days after the appointment |
-| [s.652(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must send a notice not later than 15 days after a company secretary stops |
-| [s.652(3)](https://www.elegislation.gov.hk/hk/cap622!en) | The fine for the company and for each responsible person |
-
-Anti-Money Laundering and Counter-Terrorist Financing Ordinance (Cap. 615): a person who gives company secretary services as a business needs a trust or company service provider licence. Accounting professionals and legal professionals do not need this licence.
-
-Model Articles for Private Companies Limited by Shares (Cap. 622H, Schedule 2). These rules apply if the articles of the company use the model articles:
-
-| Model article | What it says |
-| --- | --- |
-| [model article 33(1)](https://www.elegislation.gov.hk/hk/cap622H!en) | The directors can appoint a company secretary |
-| [model article 33(2)](https://www.elegislation.gov.hk/hk/cap622H!en) | The directors can remove a company secretary that they appointed |
-
-#### FORM SAMPLE: Form ND2A
-
-Sample: ND2A_Specimen-e.pdf
-
-| Box on Form ND2A | What to write |
-| --- | --- |
-| Business Registration Number | The first 8 digits of the business registration number |
-| 1 Company Name | The name exactly as on the Certificate of Incorporation or the Certificate of Change of Name |
-| 2 Cessation | For the old company secretary: put a tick in "Company Secretary" (write the name, the reason and the date) |
-| 3 Appointment (Natural Person) | For a new company secretary who is a person: put a tick in "Company Secretary" (write the name, the Hong Kong correspondence address, the identification and the date) |
-| 4 Appointment (Body Corporate) | For a new company secretary that is a company: the name, the Hong Kong address and the business registration number |
-| Trust or Company Service Provider Licence | The licence number, or the reason why a licence is not necessary |
-| Signed, Name, Date | The signature and name of a director or the company secretary |
+Cap. 622: s.474(1), s.474(4), s.475(2), s.475(3), s.476(6), s.477(2), s.477(3), s.477(5), s.648(1), s.650(4), s.652(1), s.652(2), s.652(3), Model article, model article 33(1), model article 33(2)
 
 ### 中文（繁體）
 
@@ -127,43 +88,4 @@ Sample: ND2A_Specimen-e.pdf
 
 #### 法例
 
-《公司條例》(第622章)：
-
-| 條文 | 內容 |
-| --- | --- |
-| [第474(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須有一名公司秘書 |
-| [第474(4)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 自然人必須通常居於香港，法人團體必須在香港設有註冊辦事處或營業地點 |
-| [第475(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 私人公司的唯一董事不得兼任公司秘書 |
-| [第475(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 只有一名董事的私人公司，不可由唯一董事是同一人的法人團體擔任公司秘書 |
-| [第476(6)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司不遵從委任公司秘書的指示的罰款 |
-| [第477(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司秘書辭職時，公司必須送交通知 |
-| [第477(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 如公司不會送交通知，辭職的公司秘書必須自行送交 |
-| [第477(5)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 須發出通知的辭職，在發出書面通知前不具效力 |
-| [第648(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須備存公司秘書登記冊 |
-| [第650(4)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 通訊地址必須在香港，並且不得是郵政信箱 |
-| [第652(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須在委任後的15日內送交通知 |
-| [第652(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須在公司秘書停任後的15日內送交通知 |
-| [第652(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司及每名責任人的罰款 |
-
-《私人股份有限公司的章程細則範本》(第622H章附表2)。如公司的章程細則採用章程細則範本，以下規則適用：
-
-| 章程細則範本 | 內容 |
-| --- | --- |
-| [章程細則範本第33(1)條](https://www.elegislation.gov.hk/hk/cap622H!zh-Hant-HK) | 董事可委任公司秘書 |
-| [章程細則範本第33(2)條](https://www.elegislation.gov.hk/hk/cap622H!zh-Hant-HK) | 董事可將他們委任的公司秘書免任 |
-
-《打擊洗錢及恐怖分子資金籌集條例》(第615章)：以業務形式提供公司秘書服務的人，需要信託或公司服務提供者牌照。會計專業人士及法律專業人士無須領取此牌照。
-
-#### 表格樣本：表格ND2A
-
-Sample: ND2A_Specimen-c.pdf
-
-| 表格ND2A的欄目 | 填寫內容 |
-| --- | --- |
-| 商業登記號碼 Business Registration Number | 商業登記號碼的首8位數字 |
-| 1 公司名稱 Company Name | 與公司註冊證明書或公司更改名稱證明書上的名稱完全相同 |
-| 2 停任 Cessation | 舊公司秘書：在「公司秘書」加上剔號（填寫姓名、原因及日期） |
-| 3 委任（自然人） Appointment (Natural Person) | 新公司秘書是個人：在「公司秘書」加上剔號（填寫姓名、香港通訊地址、身分識別及日期） |
-| 4 委任（法人團體） Appointment (Body Corporate) | 新公司秘書是法人團體：名稱、香港地址及商業登記號碼 |
-| 信託或公司服務提供者牌照 Trust or Company Service Provider Licence | 牌照號碼，或無須領牌的理由 |
-| 簽署、姓名、日期 Signed, Name, Date | 一名董事或公司秘書的簽署及姓名 |
+Cap. 622: 第474(1)條, 第474(4)條, 第475(2)條, 第475(3)條, 第476(6)條, 第477(2)條, 第477(3)條, 第477(5)條, 第648(1)條, 第650(4)條, 第652(1)條, 第652(2)條, 第652(3)條, 章程細則範本, 章程細則範本第33(1)條, 章程細則範本第33(2)條

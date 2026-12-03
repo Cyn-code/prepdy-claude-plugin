@@ -43,16 +43,7 @@ Example: if the members pass a special resolution on 1 June, send the copy on or
 
 #### LAW
 
-Companies Ordinance (Cap. 622):
-
-| Section | What it says |
-| --- | --- |
-| [s.622(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The resolutions and agreements that this section applies to, and a special resolution to change the company name is not included |
-| [s.622(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must send a copy not later than 15 days after the resolution passes |
-| [s.622(3)](https://www.elegislation.gov.hk/hk/cap622!en) | The company must attach a copy of the resolution to each copy of the articles that it issues later |
-| [s.622(7)](https://www.elegislation.gov.hk/hk/cap622!en) | The fine for the company and for each responsible person |
-| [s.613(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A company can dispense with annual general meetings by a resolution of all the members |
-| [s.564(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A special resolution passes by a majority of at least 75% |
+Cap. 622: s.622(1), s.622(2), s.622(3), s.622(7), s.613(1), s.564(1)
 
 ### 中文（繁體）
 
@@ -91,13 +82,4 @@ Companies Ordinance (Cap. 622):
 
 #### 法例
 
-《公司條例》(第622章)：
-
-| 條文 | 內容 |
-| --- | --- |
-| [第622(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 本條適用的決議及協議，更改公司名稱的特別決議不包括在內 |
-| [第622(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司必須在決議通過後的15日內送交文本 |
-| [第622(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司其後發出的每份章程細則文本，必須附有決議的文本 |
-| [第622(7)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司及每名責任人的罰款 |
-| [第613(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 公司可藉全體股東的決議免除舉行股東周年大會 |
-| [第564(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 特別決議以最少75%的多數票通過 |
+Cap. 622: 第622(1)條, 第622(2)條, 第622(3)條, 第622(7)條, 第613(1)條, 第564(1)條

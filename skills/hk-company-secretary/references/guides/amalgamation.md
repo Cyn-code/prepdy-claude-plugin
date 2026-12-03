@@ -48,30 +48,7 @@ Example: if the members of each company approve the amalgamation on 1 June, send
 
 #### LAW
 
-Companies Ordinance (Cap. 622):
-
-| Section | What it says |
-| --- | --- |
-| [s.679(1)](https://www.elegislation.gov.hk/hk/cap622!en) | What the solvency statement of the directors must say |
-| [s.680(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A vertical amalgamation of a holding company and its wholly owned subsidiaries |
-| [s.681(1)](https://www.elegislation.gov.hk/hk/cap622!en) | A horizontal amalgamation of wholly owned subsidiaries of the same body corporate |
-| [s.682(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The notices to secured creditors and in newspapers must be given at least 21 days before the meeting, or on or before the circulation date of a written resolution |
-| [s.683(1)](https://www.elegislation.gov.hk/hk/cap622!en) | Each director who votes for the solvency statement must issue a certificate |
-| [s.683(3)](https://www.elegislation.gov.hk/hk/cap622!en) | The offence of a solvency statement without reasonable grounds |
-| [s.684(1)](https://www.elegislation.gov.hk/hk/cap622!en) | The documents must be sent to the Registrar not later than 15 days after the approval |
-| [s.685(3)](https://www.elegislation.gov.hk/hk/cap622!en) | On the effective date the amalgamating companies stop as separate companies and the amalgamated company takes their property and debts |
-| [s.686(6)](https://www.elegislation.gov.hk/hk/cap622!en) | A copy of an order of the Court must be sent to the Registrar not later than 7 days after the order |
-
-#### FORM SAMPLE: Form NAMA1
-
-Sample: NAMA1_sample.pdf
-
-| Box on Form NAMA1 | What to write |
-| --- | --- |
-| Business Registration Number | The first 8 digits of the business registration number |
-| 1 Company Name | The name of the amalgamating company |
-| 2 Amalgamation Proposal that has been Approved | The date of the resolution that approved the amalgamation, with a copy of the resolution |
-| Signed, Name, Date | The signature and name of a director or the company secretary, with the title that does not apply deleted |
+Cap. 622: s.679(1), s.680(1), s.681(1), s.682(1), s.683(1), s.683(3), s.684(1), s.685(3), s.686(6)
 
 ### 中文（繁體）
 
@@ -114,27 +91,4 @@ Sample: NAMA1_sample.pdf
 
 #### 法例
 
-《公司條例》(第622章)：
-
-| 條文 | 內容 |
-| --- | --- |
-| [第679(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 董事的償付能力陳述必須述明的事項 |
-| [第680(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 控權公司與其全資附屬公司的縱向合併 |
-| [第681(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 同一法人團體的全資附屬公司的橫向合併 |
-| [第682(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 給有抵押債權人的通知及報章公告必須在大會前最少21日發出，或在書面決議的傳閱日期或之前發出 |
-| [第683(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 每名表決贊成償付能力陳述的董事必須發出證明書 |
-| [第683(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 沒有合理理由而作出償付能力陳述的罪行 |
-| [第684(1)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 文件必須在合併獲批准後的15日內送交處長 |
-| [第685(3)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 在生效日期，參與合併的公司不再是獨立的公司，而合併後的公司承接其財產及債項 |
-| [第686(6)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 法院命令的文本必須在命令後的7日內送交處長 |
-
-#### 表格樣本：表格NAMA1
-
-Sample: NAMA1_sample.pdf
-
-| 表格NAMA1的欄目 | 填寫內容 |
-| --- | --- |
-| 商業登記號碼 Business Registration Number | 商業登記號碼的首8位數字 |
-| 1 公司名稱 Company Name | 參與合併的公司的名稱 |
-| 2 已獲批准的合併建議 Amalgamation Proposal that has been Approved | 批准合併的決議的日期，並附上決議的文本 |
-| 簽署、姓名、日期 Signed, Name, Date | 一名董事或公司秘書的簽署及姓名，並刪去不適用的職銜 |
+Cap. 622: 第679(1)條, 第680(1)條, 第681(1)條, 第682(1)條, 第683(1)條, 第683(3)條, 第684(1)條, 第685(3)條, 第686(6)條
