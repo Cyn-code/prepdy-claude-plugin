@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "Plugins by Prepdy Limited, Hong Kong company secretary.",
-    "version": "1.0.1"
+    "version": "1.0.2"
   },
   "plugins": [
     {
       "name": "prepdy-hk-company-secretary",
       "source": "./",
       "description": "Hong Kong company secretary guide by Prepdy Limited: bilingual (English and Traditional Chinese) guides, forms, fees, deadlines and the Companies Ordinance.",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": {
         "name": "Prepdy Limited",
         "email": "info@prepdy.com",

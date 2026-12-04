@@ -27,4 +27,4 @@ The plugin contains text files only. It runs no code, has no hooks or MCP server
 
 info@prepdy.com · WhatsApp +852 6724 6583 · https://www.prepdy.com
 
-Version 1.0.1, content generated 2026-12-04T01:51:27.
+Version 1.0.2, content generated 2026-12-04T01:51:27.
